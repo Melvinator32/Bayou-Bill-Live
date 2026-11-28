@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T07:51:58",
+  "generated_at": "2026-11-28T20:05:50",
   "currency": "USD",
   "window": {
     "start": "2026-11-01",
@@ -20,7 +20,7 @@
       "prior": 14.33
     },
     "product_cost": {
-      "value": 333.32,
+      "value": 322.93,
       "prior": 98.77
     },
     "fees": {
@@ -28,11 +28,11 @@
       "prior": 25.36
     },
     "profit": {
-      "value": 119.29,
+      "value": 129.68,
       "prior": 76.55
     },
     "margin": {
-      "value": 23.5,
+      "value": 25.5,
       "prior": 38.1
     }
   },
@@ -209,7 +209,7 @@
     {
       "month": "2026-11",
       "revenue": 508.08,
-      "profit": 123.29
+      "profit": 133.68
     }
   ],
   "top_products": [
@@ -228,7 +228,7 @@
     {
       "name": "Phish Fish Sun Hoodie | Phishing Hoodie | Fishman Donut | Phish Donut | Fishing Hoodie UPF  50+ Protection",
       "revenue": 59.98,
-      "profit": 12.51,
+      "profit": 22.9,
       "units": 1
     },
     {
@@ -3069,7 +3069,7 @@
       {
         "date": "2026-11-27",
         "revenue": 59.98,
-        "cost": 41.57,
+        "cost": 31.18,
         "fees": 6.15,
         "orders": 1,
         "units": 1,
@@ -5673,7 +5673,7 @@
         "2026-11-27",
         0,
         59.98,
-        12.51,
+        22.9,
         1
       ]
     ],
