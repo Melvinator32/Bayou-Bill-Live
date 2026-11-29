@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:29:57",
+  "generated_at": "2026-11-29T20:33:36",
   "currency": "USD",
   "window": {
     "start": "2026-11-02",
@@ -8,31 +8,31 @@
   },
   "kpis": {
     "revenue": {
-      "value": 508.08,
+      "value": 548.07,
       "prior": 200.68
     },
     "orders": {
-      "value": 16,
+      "value": 17,
       "prior": 14
     },
     "avg_order_value": {
-      "value": 31.75,
+      "value": 32.24,
       "prior": 14.33
     },
     "product_cost": {
-      "value": 322.93,
+      "value": 349.14,
       "prior": 98.77
     },
     "fees": {
-      "value": 55.47,
+      "value": 59.72,
       "prior": 25.36
     },
     "profit": {
-      "value": 129.68,
+      "value": 139.21,
       "prior": 76.55
     },
     "margin": {
-      "value": 25.5,
+      "value": 25.4,
       "prior": 38.1
     }
   },
@@ -147,7 +147,7 @@
     },
     {
       "date": "2026-11-29",
-      "revenue": 0
+      "revenue": 39.99
     }
   ],
   "monthly": [
@@ -208,8 +208,8 @@
     },
     {
       "month": "2026-11",
-      "revenue": 508.08,
-      "profit": 133.68
+      "revenue": 548.07,
+      "profit": 143.46
     }
   ],
   "top_products": [
@@ -218,6 +218,12 @@
       "revenue": 208.8,
       "profit": 33.47,
       "units": 9
+    },
+    {
+      "name": "Sunwashed Phish Fish embroidered Rope Cap | Golf Hat | Fish Lover&#39;s Hat | Fishing hat | Trout / Redfish Hat",
+      "revenue": 79.98,
+      "profit": 19.56,
+      "units": 2
     },
     {
       "name": "Donut Pattern Pickleball Paddle | Phish Paddle Set with Balls",
@@ -229,12 +235,6 @@
       "name": "Phish Fish Sun Hoodie | Phishing Hoodie | Fishman Donut | Phish Donut | Fishing Hoodie UPF  50+ Protection",
       "revenue": 59.98,
       "profit": 22.9,
-      "units": 1
-    },
-    {
-      "name": "Sunwashed Phish Fish embroidered Rope Cap | Golf Hat | Fish Lover&#39;s Hat | Fishing hat | Trout / Redfish Hat",
-      "revenue": 39.99,
-      "profit": 9.78,
       "units": 1
     },
     {
@@ -252,10 +252,17 @@
   ],
   "fulfillment": {
     "shipped": 13,
-    "paid": 3,
+    "paid": 4,
     "unpaid": 0
   },
   "recent_orders": [
+    {
+      "date": "2026-11-29",
+      "products": "Sunwashed Phish Fish embroidered Rope Cap | Golf Hat | Fish Lover&#39;s Hat | Fishing hat | Trout / Redfish Hat",
+      "units": 1,
+      "status": "paid",
+      "amount": 40.66
+    },
     {
       "date": "2026-11-27",
       "products": "Phish Fish Sun Hoodie | Phishing Hoodie | Fishman Donut | Phish Donut | Fishing Hoodie UPF  50+ Protection",
@@ -318,13 +325,6 @@
       "units": 1,
       "status": "shipped",
       "amount": 32.87
-    },
-    {
-      "date": "2026-11-14",
-      "products": "Deadhead Bigfoot Kiss-Cut Stickers | Grateful Dead Inspired Vinyl Decals for Laptops, Water Bottles, Gifts, and Party Favors",
-      "units": 2,
-      "status": "shipped",
-      "amount": 14.55
     }
   ],
   "unmapped_units": 0,
@@ -3077,13 +3077,25 @@
         "shipped": 0,
         "paid": 1,
         "unpaid": 0
+      },
+      {
+        "date": "2026-11-29",
+        "revenue": 39.99,
+        "cost": 26.21,
+        "fees": 4.25,
+        "orders": 1,
+        "units": 1,
+        "unmapped_units": 0,
+        "shipped": 0,
+        "paid": 1,
+        "unpaid": 0
       }
     ],
     "products": [
+      "Sunwashed Phish Fish embroidered Rope Cap | Golf Hat | Fish Lover&#39;s Hat | Fishing hat | Trout / Redfish Hat",
       "Phish Fish Sun Hoodie | Phishing Hoodie | Fishman Donut | Phish Donut | Fishing Hoodie UPF  50+ Protection",
       "BMFS Train Graphic T-Shirt, Billy Strings Inspired Design, Unisex Tee, Casual Wear, Gift for Train Lovers, Everyday Comfort,",
       "Deadhead Bigfoot Kiss-Cut Stickers | Grateful Dead Inspired Vinyl Decals for Laptops, Water Bottles, Gifts, and Party Favors",
-      "Sunwashed Phish Fish embroidered Rope Cap | Golf Hat | Fish Lover&#39;s Hat | Fishing hat | Trout / Redfish Hat",
       "BMFS Tie-Dye Tee",
       "Donut Pattern Pickleball Paddle | Phish Paddle Set with Balls",
       "New Orleans Streetcar Shirt - IKO IKO - Comfort Colors",
@@ -3263,7 +3275,7 @@
       ],
       [
         "2025-08-30",
-        2,
+        3,
         11.16,
         5.9,
         2
@@ -3375,7 +3387,7 @@
       ],
       [
         "2025-09-16",
-        2,
+        3,
         4.85,
         2.19,
         1
@@ -3501,7 +3513,7 @@
       ],
       [
         "2025-10-02",
-        2,
+        3,
         4.46,
         2.26,
         1
@@ -3564,7 +3576,7 @@
       ],
       [
         "2025-11-01",
-        2,
+        3,
         22.3,
         12.08,
         5
@@ -3641,21 +3653,21 @@
       ],
       [
         "2025-11-11",
-        2,
+        3,
         5.38,
         2.67,
         1
       ],
       [
         "2025-11-12",
-        2,
+        3,
         13.38,
         7.17,
         3
       ],
       [
         "2025-11-14",
-        2,
+        3,
         5.38,
         2.67,
         1
@@ -3711,7 +3723,7 @@
       ],
       [
         "2025-11-30",
-        2,
+        3,
         6.09,
         2.99,
         1
@@ -3781,7 +3793,7 @@
       ],
       [
         "2025-12-03",
-        2,
+        3,
         5.38,
         2.67,
         1
@@ -3823,7 +3835,7 @@
       ],
       [
         "2025-12-05",
-        2,
+        3,
         8.92,
         4.71,
         2
@@ -3886,7 +3898,7 @@
       ],
       [
         "2025-12-09",
-        2,
+        3,
         4.46,
         2.26,
         1
@@ -4068,7 +4080,7 @@
       ],
       [
         "2025-12-22",
-        2,
+        3,
         4.46,
         2.26,
         1
@@ -4131,14 +4143,14 @@
       ],
       [
         "2026-01-16",
-        2,
+        3,
         5.38,
         2.67,
         1
       ],
       [
         "2026-01-17",
-        2,
+        3,
         5.38,
         2.67,
         1
@@ -4208,7 +4220,7 @@
       ],
       [
         "2026-01-31",
-        2,
+        3,
         5.38,
         2.67,
         1
@@ -4299,7 +4311,7 @@
       ],
       [
         "2026-02-27",
-        2,
+        3,
         9.84,
         4.93,
         2
@@ -4320,7 +4332,7 @@
       ],
       [
         "2026-03-05",
-        2,
+        3,
         6.09,
         2.99,
         1
@@ -4341,7 +4353,7 @@
       ],
       [
         "2026-03-08",
-        2,
+        3,
         5.38,
         2.67,
         1
@@ -4376,7 +4388,7 @@
       ],
       [
         "2026-03-10",
-        2,
+        3,
         5.38,
         2.67,
         1
@@ -4411,14 +4423,14 @@
       ],
       [
         "2026-03-15",
-        2,
+        3,
         111.5,
         61.21,
         25
       ],
       [
         "2026-03-17",
-        2,
+        3,
         6.09,
         2.99,
         1
@@ -4432,14 +4444,14 @@
       ],
       [
         "2026-03-18",
-        2,
+        3,
         4.46,
         2.26,
         1
       ],
       [
         "2026-03-19",
-        2,
+        3,
         4.46,
         2.26,
         1
@@ -4516,7 +4528,7 @@
       ],
       [
         "2026-04-12",
-        2,
+        3,
         8.92,
         4.51,
         2
@@ -4593,7 +4605,7 @@
       ],
       [
         "2026-04-19",
-        2,
+        3,
         5.38,
         2.67,
         1
@@ -4628,14 +4640,14 @@
       ],
       [
         "2026-05-01",
-        2,
+        3,
         6.09,
         2.99,
         1
       ],
       [
         "2026-05-03",
-        2,
+        3,
         5.38,
         2.67,
         1
@@ -4649,7 +4661,7 @@
       ],
       [
         "2026-05-08",
-        2,
+        3,
         8.92,
         4.71,
         2
@@ -4670,14 +4682,14 @@
       ],
       [
         "2026-05-14",
-        2,
+        3,
         12.18,
         6.18,
         2
       ],
       [
         "2026-05-16",
-        2,
+        3,
         17.84,
         9.63,
         4
@@ -4691,21 +4703,21 @@
       ],
       [
         "2026-05-17",
-        2,
+        3,
         30.45,
         15.76,
         5
       ],
       [
         "2026-05-18",
-        2,
+        3,
         17.56,
         8.85,
         3
       ],
       [
         "2026-05-19",
-        2,
+        3,
         12.18,
         6.18,
         2
@@ -4782,7 +4794,7 @@
       ],
       [
         "2026-06-03",
-        2,
+        3,
         4.46,
         2.26,
         1
@@ -4824,7 +4836,7 @@
       ],
       [
         "2026-06-09",
-        2,
+        3,
         6.09,
         2.99,
         1
@@ -4873,7 +4885,7 @@
       ],
       [
         "2026-06-16",
-        2,
+        3,
         6.09,
         2.99,
         1
@@ -4999,21 +5011,21 @@
       ],
       [
         "2026-07-02",
-        2,
+        3,
         5.38,
         2.67,
         1
       ],
       [
         "2026-07-03",
-        2,
+        3,
         4.46,
         2.26,
         1
       ],
       [
         "2026-07-05",
-        2,
+        3,
         5.38,
         2.67,
         1
@@ -5041,7 +5053,7 @@
       ],
       [
         "2026-07-08",
-        2,
+        3,
         4.46,
         2.26,
         1
@@ -5083,7 +5095,7 @@
       ],
       [
         "2026-07-16",
-        3,
+        0,
         46.4,
         15.58,
         1
@@ -5097,14 +5109,14 @@
       ],
       [
         "2026-07-21",
-        2,
+        3,
         6.09,
         2.99,
         1
       ],
       [
         "2026-07-22",
-        2,
+        3,
         4.46,
         2.26,
         1
@@ -5160,7 +5172,7 @@
       ],
       [
         "2026-07-27",
-        2,
+        3,
         4.46,
         2.26,
         1
@@ -5195,7 +5207,7 @@
       ],
       [
         "2026-07-30",
-        2,
+        3,
         5.38,
         2.67,
         1
@@ -5216,7 +5228,7 @@
       ],
       [
         "2026-08-06",
-        3,
+        0,
         39.99,
         9.78,
         1
@@ -5230,7 +5242,7 @@
       ],
       [
         "2026-08-10",
-        2,
+        3,
         5.58,
         2.85,
         1
@@ -5244,7 +5256,7 @@
       ],
       [
         "2026-08-11",
-        3,
+        0,
         39.99,
         9.78,
         1
@@ -5265,7 +5277,7 @@
       ],
       [
         "2026-08-15",
-        1,
+        2,
         26.22,
         10.88,
         1
@@ -5279,7 +5291,7 @@
       ],
       [
         "2026-08-17",
-        2,
+        3,
         5.58,
         2.85,
         1
@@ -5307,14 +5319,14 @@
       ],
       [
         "2026-08-19",
-        2,
+        3,
         5.58,
         2.85,
         1
       ],
       [
         "2026-08-21",
-        2,
+        3,
         5.58,
         2.85,
         1
@@ -5363,7 +5375,7 @@
       ],
       [
         "2026-08-29",
-        2,
+        3,
         9.5,
         5.24,
         2
@@ -5377,7 +5389,7 @@
       ],
       [
         "2026-08-30",
-        3,
+        0,
         39.99,
         14.77,
         1
@@ -5412,7 +5424,7 @@
       ],
       [
         "2026-09-08",
-        2,
+        3,
         5.58,
         2.85,
         1
@@ -5433,7 +5445,7 @@
       ],
       [
         "2026-09-14",
-        3,
+        0,
         39.99,
         9.78,
         1
@@ -5447,7 +5459,7 @@
       ],
       [
         "2026-09-27",
-        2,
+        3,
         4.75,
         2.52,
         1
@@ -5482,7 +5494,7 @@
       ],
       [
         "2026-10-08",
-        2,
+        3,
         4.75,
         2.52,
         1
@@ -5496,21 +5508,21 @@
       ],
       [
         "2026-10-09",
-        3,
+        0,
         39.99,
         14.77,
         1
       ],
       [
         "2026-10-13",
-        1,
+        2,
         28.72,
         11.9,
         1
       ],
       [
         "2026-10-15",
-        3,
+        0,
         39.99,
         9.78,
         1
@@ -5531,7 +5543,7 @@
       ],
       [
         "2026-10-18",
-        2,
+        3,
         5.58,
         2.85,
         1
@@ -5545,14 +5557,14 @@
       ],
       [
         "2026-10-21",
-        2,
+        3,
         9.5,
         5.04,
         2
       ],
       [
         "2026-10-23",
-        2,
+        3,
         6.22,
         3.11,
         1
@@ -5608,7 +5620,7 @@
       ],
       [
         "2026-11-14",
-        2,
+        3,
         9.5,
         5.24,
         2
@@ -5643,41 +5655,55 @@
       ],
       [
         "2026-11-22",
-        2,
+        3,
         5.58,
         2.85,
         1
       ],
       [
         "2026-11-24",
-        3,
+        0,
         39.99,
         9.78,
         1
       ],
       [
         "2026-11-25",
-        2,
+        3,
         4.75,
         2.52,
         1
       ],
       [
         "2026-11-26",
-        1,
+        2,
         28.72,
         11.9,
         1
       ],
       [
         "2026-11-27",
-        0,
+        1,
         59.98,
         22.9,
+        1
+      ],
+      [
+        "2026-11-29",
+        0,
+        39.99,
+        9.78,
         1
       ]
     ],
     "orders": [
+      {
+        "date": "2026-11-29",
+        "products": "Sunwashed Phish Fish embroidered Rope Cap | Golf Hat | Fish Lover&#39;s Hat | Fishing hat | Trout / Redfish Hat",
+        "units": 1,
+        "status": "paid",
+        "amount": 40.66
+      },
       {
         "date": "2026-11-27",
         "products": "Phish Fish Sun Hoodie | Phishing Hoodie | Fishman Donut | Phish Donut | Fishing Hoodie UPF  50+ Protection",
@@ -8013,6 +8039,17 @@
   },
   "tax": {
     "orders": [
+      {
+        "date": "2026-11-29",
+        "state": "IL",
+        "country": "US",
+        "items": 39.99,
+        "discount": 8.0,
+        "shipping": 4.89,
+        "tax": 3.78,
+        "total": 40.66,
+        "refunds": 0
+      },
       {
         "date": "2026-11-27",
         "state": "IL",
