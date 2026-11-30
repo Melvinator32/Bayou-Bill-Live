@@ -9,3 +9,4 @@ node_modules
 .wrangler
 .github
 tests
+finance

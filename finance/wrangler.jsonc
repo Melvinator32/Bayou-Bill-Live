@@ -1,0 +1,42 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // McKnight & Co. Ventures finance platform. Private: every route sits behind Cloudflare Access
+  // and the Worker re-verifies the Access token itself. Deployed only by .github/workflows/finance-deploy.yml.
+  // Deployed by Cloudflare Workers Builds (root directory finance/). A D1 id alone grants no access.
+  // keep_vars: Access settings (ACCESS_TEAM_DOMAIN, ACCESS_AUD, OWNER_EMAILS) live in the dashboard.
+  "name": "mcknight-finance",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-08-31",
+  "workers_dev": true,
+  "preview_urls": false,
+  "keep_vars": true,
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": true },
+  "observability": { "enabled": true },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "mcknight-finance", "database_id": "3936f714-f6f0-4c49-9cc7-863b36028ac0", "migrations_dir": "migrations" }
+  ],
+  // 09:13 UTC = 3:13 AM Central: one Square sync per day.
+  "triggers": { "crons": ["13 9 * * *"] },
+  "vars": { "APP_ENV": "production", "SQUARE_ENVIRONMENT": "production", "SQUARE_API_VERSION": "2026-08-19", "SQUARE_REQUEST_BUDGET": "18" },
+  "env": {
+    "staging": {
+      "name": "mcknight-finance-staging",
+      "workers_dev": true,
+      "preview_urls": false,
+      "d1_databases": [
+        { "binding": "DB", "database_name": "mcknight-finance-staging", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "migrations" }
+      ],
+      "triggers": { "crons": ["43 9 * * *"] },
+      "vars": { "APP_ENV": "staging", "SQUARE_ENVIRONMENT": "production", "SQUARE_API_VERSION": "2026-08-19", "SQUARE_REQUEST_BUDGET": "18" }
+    },
+    // Local only (wrangler dev). Sign-in is bypassed solely for localhost requests.
+    "dev": {
+      "name": "mcknight-finance-dev",
+      "d1_databases": [
+        { "binding": "DB", "database_name": "mcknight-finance-dev", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "migrations" }
+      ],
+      "triggers": { "crons": [] },
+      "vars": { "APP_ENV": "development", "DEV_AUTH_BYPASS": "1", "SQUARE_ENVIRONMENT": "sandbox", "SQUARE_API_VERSION": "2026-08-19", "SQUARE_REQUEST_BUDGET": "18" }
+    }
+  }
+}
