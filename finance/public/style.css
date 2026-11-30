@@ -25,10 +25,10 @@ button, input, select, textarea { font: inherit; color: inherit; }
 /* layout */
 .shell { display: grid; grid-template-columns: 232px 1fr; min-height: 100vh; }
 .sidebar { background: #fff; border-right: 1px solid var(--border); padding: 18px 12px; display: flex; flex-direction: column; gap: 18px; position: sticky; top: 0; height: 100vh; overflow-y: auto; }
-.brand { display: flex; gap: 10px; align-items: center; padding: 0 6px; }
-.brand-mark { width: 34px; height: 34px; border-radius: 9px; background: linear-gradient(135deg, var(--dteal), var(--cteal)); flex: none; }
-.brand strong { display: block; font-size: 15px; }
-.brand span { display: block; font-size: 11.5px; color: var(--ink-faint); }
+.brand { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 0 6px; }
+.brand-logo { display: block; width: 100%; max-width: 180px; height: auto; }
+.brand-sub { font-size: 11px; letter-spacing: .32em; text-transform: uppercase; color: var(--ink-faint); padding-left: .32em; }
+.print-logo { display: none; }
 .nav { display: flex; flex-direction: column; gap: 2px; }
 .nav a { display: flex; gap: 10px; align-items: center; padding: 9px 10px; border-radius: 9px; color: var(--ink-muted); text-decoration: none; font-weight: 550; }
 .nav a:hover { background: var(--owgreen); color: var(--ink); }
@@ -40,6 +40,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .main-col { min-width: 0; }
 .topbar { position: sticky; top: 0; z-index: 5; background: rgba(235, 242, 230, .94); backdrop-filter: blur(6px); border-bottom: 1px solid var(--border); padding: 10px 24px; display: flex; gap: 12px; align-items: center; }
 .menu-btn { display: none; }
+.topbar-mark { display: none; width: 34px; height: 34px; flex: none; }
 .controls { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
 .switch { display: flex; align-items: center; gap: 6px; }
 .switch-label { font-size: 12px; color: var(--ink-faint); font-weight: 600; }
@@ -51,6 +52,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .sidebar { position: fixed; inset: 0 30% 0 0; z-index: 30; transform: translateX(-105%); transition: transform .2s; box-shadow: 0 0 40px rgba(0, 0, 0, .15); height: 100%; }
   .sidebar.open { transform: none; }
   .menu-btn { display: inline-flex; }
+  .topbar-mark { display: block; }
   .topbar { padding: 8px 12px; }
   .view { padding: 16px 12px 60px; }
   .switch select { min-width: 0; max-width: 60vw; }
@@ -221,6 +223,7 @@ pre.diff { white-space: pre-wrap; background: #fafbf8; border: 1px solid var(--b
   .table-wrap { border: 0; overflow: visible; }
   table.data th { position: static; }
   .print-head { display: block !important; }
+  .print-logo { display: block; width: 150px; height: auto; margin: 0 0 14px; }
 }
 .print-head { display: none; margin-bottom: 10px; }
 
