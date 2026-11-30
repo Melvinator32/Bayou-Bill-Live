@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:09:56",
+  "generated_at": "2026-11-30T17:19:09",
   "currency": "USD",
   "window": {
     "start": "2026-11-03",
@@ -154,32 +154,32 @@
     {
       "month": "2025-12",
       "revenue": 573.21,
-      "profit": 391.3
+      "profit": 169.32
     },
     {
       "month": "2026-01",
       "revenue": 151.36,
-      "profit": 93.97
+      "profit": 71.71
     },
     {
       "month": "2026-02",
       "revenue": 188.93,
-      "profit": 97.63
+      "profit": 42.39
     },
     {
       "month": "2026-03",
       "revenue": 332.64,
-      "profit": 191.38
+      "profit": 136.14
     },
     {
       "month": "2026-04",
       "revenue": 296.58,
-      "profit": 130.98
+      "profit": 108.72
     },
     {
       "month": "2026-05",
       "revenue": 268.89,
-      "profit": 163.33
+      "profit": 118.81
     },
     {
       "month": "2026-06",
@@ -189,7 +189,7 @@
     {
       "month": "2026-07",
       "revenue": 355.04,
-      "profit": 170.9
+      "profit": 123.44
     },
     {
       "month": "2026-08",
@@ -513,11 +513,11 @@
       {
         "date": "2025-09-05",
         "revenue": 32.06,
-        "cost": 0,
+        "cost": 22.26,
         "fees": 3.5,
         "orders": 1,
         "units": 1,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 1,
         "paid": 0,
         "unpaid": 0
@@ -549,11 +549,11 @@
       {
         "date": "2025-09-09",
         "revenue": 32.36,
-        "cost": 0,
+        "cost": 22.0,
         "fees": 3.52,
         "orders": 1,
         "units": 1,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 1,
         "paid": 0,
         "unpaid": 0
@@ -753,11 +753,11 @@
       {
         "date": "2025-10-17",
         "revenue": 32.36,
-        "cost": 0,
+        "cost": 22.0,
         "fees": 3.52,
         "orders": 1,
         "units": 1,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 1,
         "paid": 0,
         "unpaid": 0
@@ -909,11 +909,11 @@
       {
         "date": "2025-11-23",
         "revenue": 36.26,
-        "cost": 2.0,
+        "cost": 24.26,
         "fees": 4.34,
         "orders": 2,
         "units": 2,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 2,
         "paid": 0,
         "unpaid": 0
@@ -945,11 +945,11 @@
       {
         "date": "2025-11-29",
         "revenue": 30.08,
-        "cost": 0,
+        "cost": 22.26,
         "fees": 3.31,
         "orders": 1,
         "units": 1,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 1,
         "paid": 0,
         "unpaid": 0
@@ -957,11 +957,11 @@
       {
         "date": "2025-11-30",
         "revenue": 58.31,
-        "cost": 8.48,
+        "cost": 41.46,
         "fees": 7.99,
         "orders": 5,
         "units": 6,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 5,
         "paid": 0,
         "unpaid": 0
@@ -981,11 +981,11 @@
       {
         "date": "2025-12-02",
         "revenue": 39.74,
-        "cost": 3.0,
+        "cost": 25.72,
         "fees": 4.88,
         "orders": 2,
         "units": 3,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 2,
         "paid": 0,
         "unpaid": 0
@@ -993,11 +993,11 @@
       {
         "date": "2025-12-03",
         "revenue": 46.8,
-        "cost": 5.9,
+        "cost": 28.16,
         "fees": 6.25,
         "orders": 4,
         "units": 4,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 4,
         "paid": 0,
         "unpaid": 0
@@ -1017,11 +1017,11 @@
       {
         "date": "2025-12-05",
         "revenue": 91.9,
-        "cost": 9.32,
+        "cost": 75.28,
         "fees": 10.93,
         "orders": 4,
         "units": 8,
-        "unmapped_units": 2,
+        "unmapped_units": 0,
         "shipped": 4,
         "paid": 0,
         "unpaid": 0
@@ -1089,11 +1089,11 @@
       {
         "date": "2025-12-12",
         "revenue": 42.39,
-        "cost": 3.58,
+        "cost": 25.84,
         "fees": 5.38,
         "orders": 3,
         "units": 3,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 3,
         "paid": 0,
         "unpaid": 0
@@ -1101,11 +1101,11 @@
       {
         "date": "2025-12-13",
         "revenue": 39.58,
-        "cost": 3.16,
+        "cost": 25.42,
         "fees": 4.66,
         "orders": 2,
         "units": 3,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 2,
         "paid": 0,
         "unpaid": 0
@@ -1125,11 +1125,11 @@
       {
         "date": "2025-12-16",
         "revenue": 38.28,
-        "cost": 2.32,
+        "cost": 24.58,
         "fees": 4.54,
         "orders": 2,
         "units": 2,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 2,
         "paid": 0,
         "unpaid": 0
@@ -1161,11 +1161,11 @@
       {
         "date": "2025-12-20",
         "revenue": 30.08,
-        "cost": 0,
+        "cost": 22.26,
         "fees": 3.31,
         "orders": 1,
         "units": 1,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 1,
         "paid": 0,
         "unpaid": 0
@@ -1209,11 +1209,11 @@
       {
         "date": "2025-12-27",
         "revenue": 32.36,
-        "cost": 0,
+        "cost": 22.0,
         "fees": 3.52,
         "orders": 1,
         "units": 1,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 1,
         "paid": 0,
         "unpaid": 0
@@ -1377,11 +1377,11 @@
       {
         "date": "2026-01-28",
         "revenue": 32.06,
-        "cost": 0,
+        "cost": 22.26,
         "fees": 3.5,
         "orders": 1,
         "units": 1,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 1,
         "paid": 0,
         "unpaid": 0
@@ -1413,11 +1413,11 @@
       {
         "date": "2026-02-03",
         "revenue": 30.08,
-        "cost": 0,
+        "cost": 22.26,
         "fees": 3.31,
         "orders": 1,
         "units": 1,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 1,
         "paid": 0,
         "unpaid": 0
@@ -1449,11 +1449,11 @@
       {
         "date": "2026-02-14",
         "revenue": 32.06,
-        "cost": 0,
+        "cost": 32.98,
         "fees": 3.5,
         "orders": 1,
         "units": 1,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 1,
         "paid": 0,
         "unpaid": 0
@@ -1533,11 +1533,11 @@
       {
         "date": "2026-03-03",
         "revenue": 30.08,
-        "cost": 0,
+        "cost": 22.26,
         "fees": 3.31,
         "orders": 1,
         "units": 1,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 1,
         "paid": 0,
         "unpaid": 0
@@ -1581,11 +1581,11 @@
       {
         "date": "2026-03-08",
         "revenue": 57.44,
-        "cost": 8.32,
+        "cost": 41.3,
         "fees": 7.01,
         "orders": 3,
         "units": 6,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 3,
         "paid": 0,
         "unpaid": 0
@@ -1749,11 +1749,11 @@
       {
         "date": "2026-04-12",
         "revenue": 82.26,
-        "cost": 26.31,
+        "cost": 48.57,
         "fees": 10.46,
         "orders": 5,
         "units": 7,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 5,
         "paid": 0,
         "unpaid": 0
@@ -1965,11 +1965,11 @@
       {
         "date": "2026-05-19",
         "revenue": 52.59,
-        "cost": 8.22,
+        "cost": 30.48,
         "fees": 6.55,
         "orders": 3,
         "units": 5,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 3,
         "paid": 0,
         "unpaid": 0
@@ -1989,11 +1989,11 @@
       {
         "date": "2026-05-29",
         "revenue": 43.73,
-        "cost": 4.32,
+        "cost": 26.58,
         "fees": 5.25,
         "orders": 2,
         "units": 3,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 1,
         "paid": 1,
         "unpaid": 0
@@ -2421,11 +2421,11 @@
       {
         "date": "2026-07-24",
         "revenue": 41.56,
-        "cost": 3.16,
+        "cost": 28.36,
         "fees": 4.85,
         "orders": 2,
         "units": 3,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 2,
         "paid": 0,
         "unpaid": 0
@@ -2433,11 +2433,11 @@
       {
         "date": "2026-07-27",
         "revenue": 46.52,
-        "cost": 4.74,
+        "cost": 27.0,
         "fees": 6.22,
         "orders": 4,
         "units": 4,
-        "unmapped_units": 1,
+        "unmapped_units": 0,
         "shipped": 4,
         "paid": 0,
         "unpaid": 0
@@ -3333,7 +3333,7 @@
         "2025-09-05",
         26,
         32.06,
-        28.81,
+        6.55,
         1
       ],
       [
@@ -3368,7 +3368,7 @@
         "2025-09-09",
         43,
         32.36,
-        29.09,
+        7.09,
         1
       ],
       [
@@ -3550,7 +3550,7 @@
         "2025-10-17",
         43,
         32.36,
-        29.09,
+        7.09,
         1
       ],
       [
@@ -3697,7 +3697,7 @@
         "2025-11-23",
         35,
         30.08,
-        27.02,
+        4.76,
         1
       ],
       [
@@ -3718,7 +3718,7 @@
         "2025-11-29",
         35,
         30.08,
-        27.02,
+        4.76,
         1
       ],
       [
@@ -3746,7 +3746,7 @@
         "2025-11-30",
         26,
         32.06,
-        28.81,
+        -4.16,
         1
       ],
       [
@@ -3788,7 +3788,7 @@
         "2025-12-02",
         35,
         30.08,
-        27.02,
+        4.3,
         1
       ],
       [
@@ -3816,7 +3816,7 @@
         "2025-12-03",
         35,
         30.08,
-        27.02,
+        4.76,
         1
       ],
       [
@@ -3865,7 +3865,7 @@
         "2025-12-05",
         26,
         64.12,
-        57.83,
+        -8.13,
         2
       ],
       [
@@ -3956,7 +3956,7 @@
         "2025-12-12",
         26,
         32.06,
-        28.81,
+        6.55,
         1
       ],
       [
@@ -3970,7 +3970,7 @@
         "2025-12-13",
         35,
         30.08,
-        27.02,
+        4.76,
         1
       ],
       [
@@ -4033,7 +4033,7 @@
         "2025-12-16",
         26,
         32.06,
-        28.81,
+        6.55,
         1
       ],
       [
@@ -4068,7 +4068,7 @@
         "2025-12-20",
         35,
         30.08,
-        27.02,
+        4.76,
         1
       ],
       [
@@ -4096,7 +4096,7 @@
         "2025-12-27",
         43,
         32.36,
-        29.09,
+        7.09,
         1
       ],
       [
@@ -4215,7 +4215,7 @@
         "2026-01-28",
         26,
         32.06,
-        28.81,
+        6.55,
         1
       ],
       [
@@ -4243,7 +4243,7 @@
         "2026-02-03",
         35,
         30.08,
-        27.02,
+        4.76,
         1
       ],
       [
@@ -4264,7 +4264,7 @@
         "2026-02-14",
         26,
         32.06,
-        28.81,
+        -4.16,
         1
       ],
       [
@@ -4320,7 +4320,7 @@
         "2026-03-03",
         35,
         30.08,
-        27.02,
+        4.76,
         1
       ],
       [
@@ -4369,7 +4369,7 @@
         "2026-03-08",
         26,
         32.06,
-        28.81,
+        -4.16,
         1
       ],
       [
@@ -4558,7 +4558,7 @@
         "2026-04-12",
         35,
         30.08,
-        27.02,
+        4.76,
         1
       ],
       [
@@ -4733,7 +4733,7 @@
         "2026-05-19",
         35,
         30.08,
-        27.02,
+        4.76,
         1
       ],
       [
@@ -4754,7 +4754,7 @@
         "2026-05-29",
         26,
         32.06,
-        28.81,
+        6.55,
         1
       ],
       [
@@ -5167,7 +5167,7 @@
         "2026-07-24",
         26,
         32.06,
-        28.81,
+        3.62,
         1
       ],
       [
@@ -5188,7 +5188,7 @@
         "2026-07-27",
         26,
         32.06,
-        28.81,
+        6.55,
         1
       ],
       [
