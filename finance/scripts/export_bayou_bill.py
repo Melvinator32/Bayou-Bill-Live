@@ -141,10 +141,14 @@ ON CONFLICT(source, external_id) WHERE external_id IS NOT NULL DO UPDATE SET
   discount_cents = excluded.discount_cents, net_cents = excluded.net_cents, external_status = excluded.external_status,
   excluded = CASE WHEN transactions.reconciliation_status = 'excluded' THEN transactions.excluded ELSE excluded.excluded END,
   exclusion_reason = CASE WHEN transactions.reconciliation_status = 'excluded' THEN transactions.exclusion_reason ELSE excluded.exclusion_reason END,
-  updated_by = excluded.updated_by, updated_at = strftime('%Y-%m-%dT%H:%M:%SZ','now')
+  review_flags = CASE WHEN transactions.updated_by LIKE '%@%' THEN transactions.review_flags ELSE excluded.review_flags END,
+  notes = CASE WHEN transactions.updated_by LIKE '%@%' THEN transactions.notes ELSE excluded.notes END,
+  updated_by = CASE WHEN transactions.updated_by LIKE '%@%' THEN transactions.updated_by ELSE excluded.updated_by END,
+  updated_at = strftime('%Y-%m-%dT%H:%M:%SZ','now')
 WHERE transactions.gross_cents IS NOT excluded.gross_cents OR transactions.fee_cents IS NOT excluded.fee_cents
    OR transactions.net_cents IS NOT excluded.net_cents OR transactions.external_status IS NOT excluded.external_status
-   OR transactions.date IS NOT excluded.date OR transactions.excluded IS NOT excluded.excluded;"""
+   OR transactions.date IS NOT excluded.date OR transactions.excluded IS NOT excluded.excluded
+   OR (transactions.updated_by NOT LIKE '%@%' AND (transactions.review_flags IS NOT excluded.review_flags OR transactions.notes IS NOT excluded.notes));"""
 
 
 def main(argv=None):
