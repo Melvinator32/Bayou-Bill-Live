@@ -2,17 +2,18 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   // McKnight & Co. Ventures finance platform. Private: every route sits behind Cloudflare Access
   // and the Worker re-verifies the Access token itself. Deployed only by .github/workflows/finance-deploy.yml.
-  // database_id values are filled in at deploy time by the workflow (looked up by name), so no
-  // account-specific ids live in this public repo.
+  // Deployed by Cloudflare Workers Builds (root directory finance/). A D1 id alone grants no access.
+  // keep_vars: Access settings (ACCESS_TEAM_DOMAIN, ACCESS_AUD, OWNER_EMAILS) live in the dashboard.
   "name": "mcknight-finance",
   "main": "src/worker.js",
   "compatibility_date": "2026-08-31",
   "workers_dev": true,
   "preview_urls": false,
+  "keep_vars": true,
   "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": true },
   "observability": { "enabled": true },
   "d1_databases": [
-    { "binding": "DB", "database_name": "mcknight-finance", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "migrations" }
+    { "binding": "DB", "database_name": "mcknight-finance", "database_id": "3936f714-f6f0-4c49-9cc7-863b36028ac0", "migrations_dir": "migrations" }
   ],
   // 09:13 UTC = 3:13 AM Central: one Square sync per day.
   "triggers": { "crons": ["13 9 * * *"] },
