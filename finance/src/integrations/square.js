@@ -112,7 +112,8 @@ export async function runSquareSync(env, { mode = 'incremental', kind = 'manual'
   const client = new SquareClient({
     token, version: env.SQUARE_API_VERSION || '2026-08-19',
     baseUrl: env.SQUARE_BASE_URL || SQUARE_BASES[environment],
-    budget: budget ?? Number(env.SQUARE_REQUEST_BUDGET || 40), fetchImpl,
+    // Free plan: 50 subrequests and 50 D1 queries per invocation; 18 Square calls keeps both well under.
+    budget: budget ?? Number(env.SQUARE_REQUEST_BUDGET || 18), fetchImpl,
   });
 
   const started = nowISO();

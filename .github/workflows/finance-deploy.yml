@@ -1,0 +1,111 @@
+# Test and deploy the McKnight & Co. finance platform (finance/).
+#
+# - Every push to a feature/finance-* branch: run tests, then deploy to STAGING.
+# - Production: run this workflow by hand from main with environment = production.
+#   Add required reviewers to the "production" GitHub Environment so a deploy waits for approval.
+#
+# Needs (repository secrets): CLOUDFLARE_API_TOKEN (Workers Scripts:Edit, D1:Edit, Account Settings:Read),
+# CLOUDFLARE_ACCOUNT_ID. Per GitHub Environment (staging / production):
+#   variables ACCESS_TEAM_DOMAIN (e.g. mcknight.cloudflareaccess.com), ACCESS_AUD, OWNER_EMAILS, VIEWER_EMAILS (optional)
+#   secret    SQUARE_ACCESS_TOKEN (optional until Square is connected)
+# Without the Cloudflare secrets the deploy job is skipped; tests still run.
+name: Deploy finance platform
+
+on:
+  push:
+    branches: ['feature/finance-**']
+    paths: ['finance/**', '.github/workflows/finance-deploy.yml']
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: Where to deploy
+        type: choice
+        options: [staging, production]
+        default: staging
+
+permissions:
+  contents: read
+
+concurrency:
+  group: finance-deploy-${{ inputs.environment || 'staging' }}
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: finance } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: finance/package-lock.json }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: npm ci
+      - name: Unit tests
+        run: npm test
+      - name: Bayou Bill export tests
+        run: pip install -q pytest && python -m pytest -q test/test_export_bayou_bill.py
+      - name: End-to-end test (local Worker + local D1 + mock Square)
+        run: npm run e2e
+
+  deploy:
+    needs: test
+    runs-on: ubuntu-latest
+    environment: ${{ inputs.environment || 'staging' }}
+    defaults: { run: { working-directory: finance } }
+    env:
+      TARGET: ${{ inputs.environment || 'staging' }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check prerequisites
+        id: pre
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::notice::CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID not set; skipping deploy."
+            echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          if [ "$TARGET" = "production" ] && [ "$GITHUB_REF" != "refs/heads/main" ]; then
+            echo "::error::Production deploys only from main."; exit 1
+          fi
+          echo "skip=false" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        if: steps.pre.outputs.skip == 'false'
+        with: { node-version: 22, cache: npm, cache-dependency-path: finance/package-lock.json }
+      - if: steps.pre.outputs.skip == 'false'
+        run: npm ci
+      - name: Resolve D1 database (create if missing) and write its id into the config
+        if: steps.pre.outputs.skip == 'false'
+        run: |
+          if [ "$TARGET" = "production" ]; then DB=mcknight-finance; else DB=mcknight-finance-staging; fi
+          ID=$(node scripts/d1.mjs ensure "$DB")
+          # Replace the placeholder id on the line that names this database (ids stay out of git).
+          sed -i "/\"database_name\": \"$DB\"/s/00000000-0000-0000-0000-000000000000/$ID/" wrangler.jsonc
+          echo "DB=$DB" >> "$GITHUB_ENV"
+          if [ "$TARGET" = "production" ]; then echo "ENVFLAG=" >> "$GITHUB_ENV"; else echo "ENVFLAG=--env=staging" >> "$GITHUB_ENV"; fi
+      - name: Record a restore point (D1 Time Travel), then apply migrations
+        if: steps.pre.outputs.skip == 'false'
+        run: |
+          echo "Restore point before migrating (use: wrangler d1 time-travel restore $DB --bookmark=<id>):"
+          npx wrangler d1 time-travel info "$DB" $ENVFLAG || echo "::warning::Could not read a Time Travel bookmark"
+          npx wrangler d1 migrations apply DB --remote $ENVFLAG
+      - name: Deploy Worker
+        if: steps.pre.outputs.skip == 'false'
+        env:
+          ACCESS_TEAM_DOMAIN: ${{ vars.ACCESS_TEAM_DOMAIN }}
+          ACCESS_AUD: ${{ vars.ACCESS_AUD }}
+          OWNER_EMAILS: ${{ vars.OWNER_EMAILS }}
+          VIEWER_EMAILS: ${{ vars.VIEWER_EMAILS }}
+        run: |
+          npx wrangler deploy $ENVFLAG \
+            --var "ACCESS_TEAM_DOMAIN:${ACCESS_TEAM_DOMAIN}" --var "ACCESS_AUD:${ACCESS_AUD}" \
+            --var "OWNER_EMAILS:${OWNER_EMAILS}" --var "VIEWER_EMAILS:${VIEWER_EMAILS}"
+      - name: Store Square token as an encrypted Worker secret
+        if: steps.pre.outputs.skip == 'false'
+        env:
+          SQUARE_ACCESS_TOKEN: ${{ secrets.SQUARE_ACCESS_TOKEN }}
+        run: |
+          if [ -z "$SQUARE_ACCESS_TOKEN" ]; then echo "::notice::No SQUARE_ACCESS_TOKEN for $TARGET yet."; exit 0; fi
+          printf '%s' "$SQUARE_ACCESS_TOKEN" | npx wrangler secret put SQUARE_ACCESS_TOKEN $ENVFLAG > /dev/null
+          echo "Square token stored."

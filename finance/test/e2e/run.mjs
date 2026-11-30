@@ -26,9 +26,11 @@ async function api(method, path, body) {
 }
 
 async function main() {
+  try { await fetch(BASE + '/'); throw new Error(`Port ${PORT} is already in use; stop the other server first`); } catch (e) { if (e.message.startsWith('Port')) throw e; }
   rmSync(STATE, { recursive: true, force: true });
   mkdirSync(STATE, { recursive: true });
-  writeFileSync(join(ROOT, '.dev.vars'), 'SQUARE_ACCESS_TOKEN=test-square-token\nSQUARE_BASE_URL=http://127.0.0.1:9911\n');
+  // A tiny request budget forces the Square sync to stop and resume across several chunks.
+  writeFileSync(join(ROOT, '.dev.vars'), 'SQUARE_ACCESS_TOKEN=test-square-token\nSQUARE_BASE_URL=http://127.0.0.1:9911\nSQUARE_REQUEST_BUDGET=3\n');
   console.log('Applying migrations to a fresh local database');
   wr(['d1', 'migrations', 'apply', 'DB', '--local', '--env', 'dev', '--persist-to', STATE]);
 
@@ -48,7 +50,7 @@ c.commit()`]);
 
   const mock = await startMockSquare(9911);
   console.log('Starting wrangler dev');
-  const dev = spawn('npx', ['wrangler', 'dev', '--env', 'dev', '--port', String(PORT), '--ip', '127.0.0.1', '--persist-to', STATE, '--show-interactive-dev-session=false'], { cwd: ROOT, env, stdio: ['ignore', 'pipe', 'pipe'] });
+  const dev = spawn('npx', ['wrangler', 'dev', '--env', 'dev', '--port', String(PORT), '--ip', '127.0.0.1', '--persist-to', STATE, '--show-interactive-dev-session=false', '--test-scheduled'], { cwd: ROOT, env, stdio: ['ignore', 'pipe', 'pipe'], detached: true });
   let log = '';
   dev.stdout.on('data', d => (log += d)); dev.stderr.on('data', d => (log += d));
   try {
@@ -80,7 +82,9 @@ c.commit()`]);
 
     await step('Square backfill: pagination, 429 retry, all object types, read-only calls only', async () => {
       let r, guard = 0;
-      do { r = await api('POST', '/api/integrations/square/sync', { mode: 'backfill' }); } while (!r.done && guard++ < 20);
+      let chunks = 0;
+      do { r = await api('POST', '/api/integrations/square/sync', { mode: 'backfill' }); chunks++; } while (!r.done && guard++ < 20);
+      assert.ok(chunks > 1, 'sync resumed across chunks');
       assert.ok(!r.error, r.error);
       assert.equal(r.stats.payments, 4);
       assert.equal(r.stats.refunds, 1);
@@ -110,7 +114,7 @@ c.commit()`]);
     await step('Re-sync is idempotent; a status change updates in place with an audit entry', async () => {
       const before = (await api('GET', '/api/transactions?source=square&limit=1')).total;
       mock.state.payment1Status = 'CANCELED';
-      let r; do { r = await api('POST', '/api/integrations/square/sync', { mode: 'backfill', reset: true }); } while (!r.done);
+      let r, first = true; do { r = await api('POST', '/api/integrations/square/sync', { mode: 'backfill', reset: first }); first = false; } while (!r.done);
       const after = await api('GET', '/api/transactions?source=square&limit=50');
       assert.equal(after.total, before);
       const p1 = after.rows.find(x => x.external_id === 'payment:P1');
@@ -119,7 +123,7 @@ c.commit()`]);
       const detail = await api('GET', `/api/transactions/${p1.id}`);
       assert.ok(detail.audit.some(a => a.action === 'update' && JSON.parse(a.after_json).external_status === 'CANCELED'));
       mock.state.payment1Status = 'COMPLETED';
-      do { r = await api('POST', '/api/integrations/square/sync', { mode: 'backfill', reset: true }); } while (!r.done);
+      first = true; do { r = await api('POST', '/api/integrations/square/sync', { mode: 'backfill', reset: first }); first = false; } while (!r.done);
     });
 
     const checking = `Details,Posting Date,Description,Amount,Type,Balance,Check or Slip #
@@ -262,6 +266,15 @@ DEBIT,11/03/2026,"FIGMA",-15.00,DEBIT_CARD,4288.86,,
       assert.ok(!log.includes('test-square-token'), 'not in Worker logs');
     });
 
+    await step('Daily cron runs the Square sync, matching and recurring refresh', async () => {
+      const before = (await api('GET', '/api/integrations/square/runs')).length;
+      const r = await fetch(BASE + '/__scheduled?cron=13+9+*+*+*');
+      assert.equal(r.status, 200);
+      await new Promise(res => setTimeout(res, 1500));
+      const runs = await api('GET', '/api/integrations/square/runs');
+      assert.ok(runs.length > before && runs[0].kind === 'scheduled', 'a scheduled run was recorded');
+    });
+
     await step('Static app is served with security headers', async () => {
       const r = await fetch(BASE + '/');
       assert.equal(r.status, 200);
@@ -270,8 +283,10 @@ DEBIT,11/03/2026,"FIGMA",-15.00,DEBIT_CARD,4288.86,,
     });
 
     console.log(`\nE2E passed: ${passed} checks`);
+    if (process.env.E2E_KEEP === '1') { console.log(`Serving at ${BASE} (E2E_KEEP=1); Ctrl-C to stop`); await new Promise(r => process.on('SIGTERM', r)); }
   } finally {
-    dev.kill('SIGTERM');
+    // Kill the whole process group (npx -> wrangler -> workerd) so no server outlives the test.
+    try { process.kill(-dev.pid, 'SIGTERM'); } catch { dev.kill('SIGTERM'); }
     mock.server.close();
     rmSync(join(ROOT, '.dev.vars'), { force: true });
   }

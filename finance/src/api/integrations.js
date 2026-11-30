@@ -161,3 +161,10 @@ export async function createRecurring({ env, request, user }) {
 export async function detectRecurringNow({ env }) {
   return json({ detected: await refreshRecurring(env.DB) });
 }
+
+export async function listSubscriptions({ env, url }) {
+  const business = url.searchParams.get('business') || 'all';
+  return json(await all(env.DB, `SELECT s.*, c.display_name AS customer_name FROM subscriptions s
+    LEFT JOIN customers c ON c.source = s.source AND c.external_id = s.customer_ref
+    ${business !== 'all' ? 'WHERE s.business_id = ?' : ''} ORDER BY s.status, s.start_date DESC LIMIT 500`, ...(business !== 'all' ? [business] : [])));
+}

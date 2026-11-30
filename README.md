@@ -8,6 +8,8 @@ jamesmcknight.me/demos/bayou-bill-shop-tracker/ stays on made-up data.
 - `index.html`: the public dashboard, deployed as a Cloudflare Worker (`wrangler.jsonc`). It reads `data.json`.
 - `.assetsignore`: keeps the app source and repo files out of the deployment; only the page and `data.json` are served.
 - `data.json`: written by `publish_snapshot.py`. Never edit it by hand.
+- `finance/`: the private McKnight & Co. Ventures finance platform (Cloudflare Worker + D1, behind
+  Cloudflare Access). Excluded from the public page by `.assetsignore`. See `finance/README.md`.
 
 ## Never commit tracker.db
 

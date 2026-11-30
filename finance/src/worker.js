@@ -73,6 +73,7 @@ add('POST', '/api/integrations/square/sync', integ.syncSquare);
 add('POST', '/api/reconcile', integ.reconcileNow);
 add('GET', '/api/reconcile', integ.reconciliationStatus);
 add('GET', '/api/invoices', integ.listInvoices);
+add('GET', '/api/subscriptions', integ.listSubscriptions);
 add('POST', '/api/invoices', integ.saveInvoice);
 add('PATCH', '/api/invoices/:id', integ.saveInvoice);
 add('POST', '/api/recurring', integ.createRecurring);

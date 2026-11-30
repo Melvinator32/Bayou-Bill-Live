@@ -16,7 +16,7 @@
   ],
   // 09:13 UTC = 3:13 AM Central: one Square sync per day.
   "triggers": { "crons": ["13 9 * * *"] },
-  "vars": { "APP_ENV": "production", "SQUARE_ENVIRONMENT": "production", "SQUARE_API_VERSION": "2026-08-19", "SQUARE_REQUEST_BUDGET": "40" },
+  "vars": { "APP_ENV": "production", "SQUARE_ENVIRONMENT": "production", "SQUARE_API_VERSION": "2026-08-19", "SQUARE_REQUEST_BUDGET": "18" },
   "env": {
     "staging": {
       "name": "mcknight-finance-staging",
@@ -26,7 +26,7 @@
         { "binding": "DB", "database_name": "mcknight-finance-staging", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "migrations" }
       ],
       "triggers": { "crons": ["43 9 * * *"] },
-      "vars": { "APP_ENV": "staging", "SQUARE_ENVIRONMENT": "production", "SQUARE_API_VERSION": "2026-08-19", "SQUARE_REQUEST_BUDGET": "40" }
+      "vars": { "APP_ENV": "staging", "SQUARE_ENVIRONMENT": "production", "SQUARE_API_VERSION": "2026-08-19", "SQUARE_REQUEST_BUDGET": "18" }
     },
     // Local only (wrangler dev). Sign-in is bypassed solely for localhost requests.
     "dev": {
@@ -35,7 +35,7 @@
         { "binding": "DB", "database_name": "mcknight-finance-dev", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "migrations" }
       ],
       "triggers": { "crons": [] },
-      "vars": { "APP_ENV": "development", "DEV_AUTH_BYPASS": "1", "SQUARE_ENVIRONMENT": "sandbox", "SQUARE_API_VERSION": "2026-08-19", "SQUARE_REQUEST_BUDGET": "40" }
+      "vars": { "APP_ENV": "development", "DEV_AUTH_BYPASS": "1", "SQUARE_ENVIRONMENT": "sandbox", "SQUARE_API_VERSION": "2026-08-19", "SQUARE_REQUEST_BUDGET": "18" }
     }
   }
 }
