@@ -144,9 +144,21 @@ class PrintifyConnector(Connector):
             time.sleep(0.2)
         return sku_cost, listing_cost, sku_to_listing, titles
 
-    def _collect_shipping(self, shop_id, settings):
-        """Best-effort: variant sku -> blended per-unit shipping, from orders."""
+    def _collect_shipping(self, shop_id, settings, order_costs=None):
+        """Best-effort: variant sku -> blended per-unit shipping, from orders.
+
+        If `order_costs` (a dict) is passed, it is also filled with what Printify
+        actually charged per unit, from order history:
+            order_costs["sku"][sku]     = [unit_cost, ...]
+            order_costs["title"][title] = [unit_cost, ...]   (lower-cased title)
+        This covers products later deleted or re-created in Printify, which no
+        longer appear in the product catalog but still have orders.
+        """
         ship_sum, ship_qty = {}, {}
+        if order_costs is not None:
+            order_costs.setdefault("sku", {})
+            order_costs.setdefault("title", {})
+            order_costs.setdefault("ship_title", {})
         page = 1
         try:
             while page <= 80:
@@ -162,14 +174,25 @@ class PrintifyConnector(Connector):
                     oship = _cents(o.get("total_shipping"))
                     oqty = sum((li.get("quantity") or 1) for li in items) or 1
                     for li in items:
-                        sk = ((li.get("metadata") or {}).get("sku") or "").strip()
-                        if not sk:
-                            continue
+                        meta = li.get("metadata") or {}
+                        sk = (meta.get("sku") or "").strip()
                         qty = li.get("quantity") or 1
                         if li.get("shipping_cost") is not None:
                             ship = _cents(li.get("shipping_cost"))
                         else:
                             ship = oship * (qty / oqty)
+                        if order_costs is not None and li.get("cost"):
+                            # Line item cost is Printify's per-unit production cost (same
+                            # basis as a catalog variant's cost).
+                            unit = _cents(li.get("cost"))
+                            title = (meta.get("title") or "").strip().lower()
+                            if sk:
+                                order_costs["sku"].setdefault(sk, []).append(unit)
+                            if title:
+                                order_costs["title"].setdefault(title, []).append(unit)
+                                order_costs["ship_title"].setdefault(title, []).append(ship / qty)
+                        if not sk:
+                            continue
                         ship_sum[sk] = ship_sum.get(sk, 0.0) + ship
                         ship_qty[sk] = ship_qty.get(sk, 0) + qty
                 last = data.get("last_page") if isinstance(data, dict) else None
@@ -182,6 +205,35 @@ class PrintifyConnector(Connector):
         return {sk: round(ship_sum[sk] / ship_qty[sk], 4)
                 for sk in ship_sum if ship_qty.get(sk)}
 
+    def _fill_from_orders(self, order_costs, sold_skus, sku_cost, sku_ship,
+                          listing_cost, titles):
+        """Cost sold items the product catalog no longer covers, from what
+        Printify actually charged on past orders (SKU first, then title)."""
+        avg = lambda xs: round(sum(xs) / len(xs), 4)
+        by_sku, by_title = order_costs.get("sku", {}), order_costs.get("title", {})
+        ship_title = order_costs.get("ship_title", {})
+        for sk in sold_skus:
+            if sk not in sku_cost and by_sku.get(sk):
+                sku_cost[sk] = avg(by_sku[sk])
+                titles.setdefault(sk, "")
+        self._order_listing_ship = {}
+        conn = get_db()
+        try:
+            rows = conn.execute("""SELECT DISTINCT listing_id, sku, item_name FROM etsy_items
+                                   WHERE listing_id != ''""").fetchall()
+        finally:
+            conn.close()
+        for r in rows:
+            lid, sk, name = r["listing_id"], (r["sku"] or ""), (r["item_name"] or "")
+            if (sk and sk in sku_cost) or lid in listing_cost:
+                continue
+            key = name.strip().lower()
+            if key and by_title.get(key):
+                listing_cost[lid] = avg(by_title[key])
+                titles[lid] = name
+                if ship_title.get(key):
+                    self._order_listing_ship[lid] = avg(ship_title[key])
+
     def sync(self, settings):
         if not self.is_configured(settings):
             raise RuntimeError("Printify not configured - add your token.")
@@ -190,7 +242,10 @@ class PrintifyConnector(Connector):
 
         sku_cost, listing_cost, sku_to_listing, titles = self._collect_products(
             shop_id, settings, sold_skus, sold_listings)
-        sku_ship = self._collect_shipping(shop_id, settings)
+        order_costs = {}
+        sku_ship = self._collect_shipping(shop_id, settings, order_costs)
+        self._fill_from_orders(order_costs, sold_skus, sku_cost, sku_ship,
+                               listing_cost, titles)
 
         # listing-level shipping = average of that listing's variant shipping
         listing_ship_acc = {}
@@ -199,6 +254,7 @@ class PrintifyConnector(Connector):
                 listing_ship_acc.setdefault(lid, []).append(sku_ship[sk])
         listing_ship = {lid: round(sum(v) / len(v), 4)
                         for lid, v in listing_ship_acc.items() if v}
+        listing_ship.update(getattr(self, "_order_listing_ship", {}))
 
         conn = get_db()
         now = datetime.now().isoformat(timespec="seconds")
