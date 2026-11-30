@@ -48,7 +48,31 @@ jobs:
           PRINTIFY_TOKEN: ${{ secrets.PRINTIFY_TOKEN }}
           PRINTIFY_SHOP_ID: ${{ secrets.PRINTIFY_SHOP_ID }}
           NEW_REFRESH_TOKEN_FILE: ${{ runner.temp }}/etsy_refresh_token
+          TRACKER_DB_KEEP: ${{ runner.temp }}/tracker.db
         run: python cloud_publish.py
+
+      # Optional: push Bayou Bill revenue, fees and Printify costs into the finance platform.
+      # Skips quietly until CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID are set, and never
+      # blocks publishing the public page.
+      - name: Push Bayou Bill ledger to the finance platform
+        continue-on-error: true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          TARGETS: ${{ vars.FINANCE_INGEST_TARGETS || 'mcknight-finance-staging' }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::notice::Finance platform not set up yet (no CLOUDFLARE_API_TOKEN); skipping."
+            exit 0
+          fi
+          python finance/scripts/export_bayou_bill.py --db "$RUNNER_TEMP/tracker.db" --out "$RUNNER_TEMP/bayou_bill.sql"
+          for db in ${TARGETS//,/ }; do
+            node finance/scripts/d1.mjs execute "$db" "$RUNNER_TEMP/bayou_bill.sql"
+          done
+
+      - name: Remove synced database
+        if: always()
+        run: rm -f "$RUNNER_TEMP/tracker.db" "$RUNNER_TEMP/tracker.db-wal" "$RUNNER_TEMP/tracker.db-shm" "$RUNNER_TEMP/bayou_bill.sql"
 
       - name: Save rotated Etsy refresh token
         env:

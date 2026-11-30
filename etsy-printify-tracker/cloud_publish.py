@@ -117,9 +117,13 @@ def main():
 
     repo_root = Path(__file__).resolve().parent.parent
     rotated = []
+    # TRACKER_DB_KEEP (optional): keep the synced database at this path for a later step
+    # (the finance-platform export) instead of discarding it. It is never committed.
+    keep = (os.environ.get("TRACKER_DB_KEEP") or "").strip()
     try:
         with tempfile.TemporaryDirectory() as tmp, capture_refresh_tokens(requests, rotated):
-            out = run(os.environ, out_dir=repo_root, db_path=Path(tmp) / "tracker.db")
+            db_path = Path(keep) if keep else Path(tmp) / "tracker.db"
+            out = run(os.environ, out_dir=repo_root, db_path=db_path)
     except PublishError as e:
         print(f"[fail] {e}\nNothing published; the live page keeps its last numbers.")
         return 1
