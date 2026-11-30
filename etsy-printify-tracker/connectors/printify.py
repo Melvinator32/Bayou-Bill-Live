@@ -212,20 +212,23 @@ class PrintifyConnector(Connector):
         avg = lambda xs: round(sum(xs) / len(xs), 4)
         by_sku, by_title = order_costs.get("sku", {}), order_costs.get("title", {})
         ship_title = order_costs.get("ship_title", {})
-        for sk in sold_skus:
-            if sk not in sku_cost and by_sku.get(sk):
-                sku_cost[sk] = avg(by_sku[sk])
-                titles.setdefault(sk, "")
+        # Only items with NO catalog cost at all (neither SKU nor listing) are filled,
+        # so costs that already come from the catalog never change.
         self._order_listing_ship = {}
         conn = get_db()
         try:
-            rows = conn.execute("""SELECT DISTINCT listing_id, sku, item_name FROM etsy_items
-                                   WHERE listing_id != ''""").fetchall()
+            rows = conn.execute("""SELECT DISTINCT listing_id, sku, item_name FROM etsy_items""").fetchall()
         finally:
             conn.close()
         for r in rows:
-            lid, sk, name = r["listing_id"], (r["sku"] or ""), (r["item_name"] or "")
-            if (sk and sk in sku_cost) or lid in listing_cost:
+            lid, sk, name = (r["listing_id"] or ""), (r["sku"] or ""), (r["item_name"] or "")
+            if (sk and sk in sku_cost) or (lid and lid in listing_cost):
+                continue
+            if sk and by_sku.get(sk):
+                sku_cost[sk] = avg(by_sku[sk])
+                titles.setdefault(sk, name)
+                continue
+            if not lid:
                 continue
             key = name.strip().lower()
             if key and by_title.get(key):
