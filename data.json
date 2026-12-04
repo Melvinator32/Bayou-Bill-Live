@@ -1,46 +1,42 @@
 {
-  "generated_at": "2026-12-03T07:25:16",
+  "generated_at": "2026-12-04T07:57:19",
   "currency": "USD",
   "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03",
+    "start": "2026-11-07",
+    "end": "2026-12-04",
     "days": 28
   },
   "kpis": {
     "revenue": {
-      "value": 648.32,
-      "prior": 189.71
+      "value": 679.9,
+      "prior": 172.92
     },
     "orders": {
-      "value": 22,
+      "value": 25,
       "prior": 12
     },
     "avg_order_value": {
-      "value": 29.47,
-      "prior": 15.81
+      "value": 27.2,
+      "prior": 14.41
     },
     "product_cost": {
-      "value": 422.21,
-      "prior": 103.45
+      "value": 436.82,
+      "prior": 100.04
     },
     "fees": {
-      "value": 71.49,
-      "prior": 23.42
+      "value": 75.84,
+      "prior": 21.83
     },
     "profit": {
-      "value": 154.62,
-      "prior": 62.84
+      "value": 167.24,
+      "prior": 51.05
     },
     "margin": {
-      "value": 23.8,
-      "prior": 33.1
+      "value": 24.6,
+      "prior": 29.5
     }
   },
   "daily_revenue": [
-    {
-      "date": "2026-11-06",
-      "revenue": 23.2
-    },
     {
       "date": "2026-11-07",
       "revenue": 0
@@ -147,88 +143,92 @@
     },
     {
       "date": "2026-12-03",
-      "revenue": 12.44
+      "revenue": 57.18
+    },
+    {
+      "date": "2026-12-04",
+      "revenue": 10.04
     }
   ],
   "monthly": [
     {
       "month": "2026-01",
       "revenue": 151.36,
-      "profit": 68.77
+      "profit": 55.0
     },
     {
       "month": "2026-02",
       "revenue": 188.93,
-      "profit": 45.88
+      "profit": 36.4
     },
     {
       "month": "2026-03",
       "revenue": 332.64,
-      "profit": 28.09
+      "profit": 125.56
     },
     {
       "month": "2026-04",
       "revenue": 296.58,
-      "profit": 97.8
+      "profit": 104.13
     },
     {
       "month": "2026-05",
       "revenue": 268.89,
-      "profit": 90.13
+      "profit": 102.1
     },
     {
       "month": "2026-06",
       "revenue": 255.28,
-      "profit": 113.44
+      "profit": 83.35
     },
     {
       "month": "2026-07",
       "revenue": 355.04,
-      "profit": 106.28
+      "profit": 100.49
     },
     {
       "month": "2026-08",
       "revenue": 323.27,
-      "profit": 123.62
+      "profit": 77.12
     },
     {
       "month": "2026-09",
       "revenue": 171.01,
-      "profit": 48.83
+      "profit": 43.94
     },
     {
       "month": "2026-10",
       "revenue": 240.75,
-      "profit": 74.37
+      "profit": 80.4
     },
     {
       "month": "2026-11",
       "revenue": 559.23,
-      "profit": 136.49
+      "profit": 135.59
     },
     {
       "month": "2026-12",
-      "revenue": 89.09,
-      "profit": 23.63
+      "revenue": 143.87,
+      "profit": 41.48
     }
   ],
   "top_products": [
     {
       "name": "Alligator Second Line New Orleans Glass, 10oz, Mardi Gras Gift, Bachelor party gift, Unique Gift for whiskey Lovers, Party Glass",
-      "revenue": 208.8,
-      "profit": 33.47,
-      "units": 9
+      "revenue": 185.6,
+      "profit": 29.89,
+      "units": 8
     },
     {
       "name": "Sunwashed Phish Fish embroidered Rope Cap | Golf Hat | Fish Lover&#39;s Hat | Fishing hat | Trout / Redfish Hat",
-      "revenue": 79.98,
-      "profit": 19.56,
-      "units": 2
+      "revenue": 119.97,
+      "profit": 29.34,
+      "units": 3
     },
     {
       "name": "BMFS Tie-Dye Tee",
       "revenue": 67.36,
-      "profit": 20.47,
+      "profit": 25.42,
       "units": 2
     },
     {
@@ -252,10 +252,38 @@
   ],
   "fulfillment": {
     "shipped": 15,
-    "paid": 7,
+    "paid": 10,
     "unpaid": 0
   },
   "recent_orders": [
+    {
+      "date": "2026-12-04",
+      "products": "Deadhead Bigfoot Kiss-Cut Stickers | Grateful Dead Inspired Vinyl Decals for Laptops, Water Bottles, Gifts, and Party Favors",
+      "units": 1,
+      "status": "paid",
+      "amount": 10.56
+    },
+    {
+      "date": "2026-12-04",
+      "products": "Stand up Bass or Cello, Bluegrass, Musical Bear Stickers: Whimsical Decor for Music Lovers, Gifts for Nature Enthusiasts, Laptop Decals",
+      "units": 1,
+      "status": "paid",
+      "amount": 9.52
+    },
+    {
+      "date": "2026-12-03",
+      "products": "Phish Donut Trout vinyl Stickers, Phish Concert Design, Vinyl Decal, Laptop Sticker, Water Bottle Decal, Music Festival",
+      "units": 1,
+      "status": "paid",
+      "amount": 9.6
+    },
+    {
+      "date": "2026-12-03",
+      "products": "Sunwashed Phish Fish embroidered Rope Cap | Golf Hat | Fish Lover&#39;s Hat | Fishing hat | Trout / Redfish Hat",
+      "units": 1,
+      "status": "paid",
+      "amount": 47.73
+    },
     {
       "date": "2026-12-03",
       "products": "Phish Donut Trout vinyl Stickers, Phish Concert Design, Vinyl Decal, Laptop Sticker, Water Bottle Decal, Music Festival",
@@ -297,34 +325,6 @@
       "units": 1,
       "status": "paid",
       "amount": 40.66
-    },
-    {
-      "date": "2026-11-27",
-      "products": "Phish Fish Sun Hoodie | Phishing Hoodie | Fishman Donut | Phish Donut | Fishing Hoodie UPF  50+ Protection",
-      "units": 1,
-      "status": "paid",
-      "amount": 77.32
-    },
-    {
-      "date": "2026-11-26",
-      "products": "BMFS Train Graphic T-Shirt, Billy Strings Inspired Design, Unisex Tee, Casual Wear, Gift for Train Lovers, Everyday Comfort,",
-      "units": 1,
-      "status": "shipped",
-      "amount": 24.07
-    },
-    {
-      "date": "2026-11-25",
-      "products": "Deadhead Bigfoot Kiss-Cut Stickers | Grateful Dead Inspired Vinyl Decals for Laptops, Water Bottles, Gifts, and Party Favors",
-      "units": 1,
-      "status": "shipped",
-      "amount": 9.41
-    },
-    {
-      "date": "2026-11-24",
-      "products": "Sunwashed Phish Fish embroidered Rope Cap | Golf Hat | Fish Lover&#39;s Hat | Fishing hat | Trout / Redfish Hat",
-      "units": 1,
-      "status": "paid",
-      "amount": 44.88
     }
   ],
   "unmapped_units": 0,
@@ -465,7 +465,7 @@
       {
         "date": "2025-08-30",
         "revenue": 16.74,
-        "cost": 6.0,
+        "cost": 15.18,
         "fees": 2.49,
         "orders": 2,
         "units": 3,
@@ -501,7 +501,7 @@
       {
         "date": "2025-09-04",
         "revenue": 14.25,
-        "cost": 4.74,
+        "cost": 9.03,
         "fees": 2.2,
         "orders": 1,
         "units": 3,
@@ -585,7 +585,7 @@
       {
         "date": "2025-09-16",
         "revenue": 4.85,
-        "cost": 2.0,
+        "cost": 6.59,
         "fees": 0.91,
         "orders": 1,
         "units": 1,
@@ -621,7 +621,7 @@
       {
         "date": "2025-09-20",
         "revenue": 4.75,
-        "cost": 1.58,
+        "cost": 5.87,
         "fees": 0.9,
         "orders": 1,
         "units": 1,
@@ -705,7 +705,7 @@
       {
         "date": "2025-10-02",
         "revenue": 9.37,
-        "cost": 7.29,
+        "cost": 3.0,
         "fees": 1.79,
         "orders": 2,
         "units": 2,
@@ -789,7 +789,7 @@
       {
         "date": "2025-11-01",
         "revenue": 46.05,
-        "cost": 37.25,
+        "cost": 15.8,
         "fees": 5.02,
         "orders": 1,
         "units": 10,
@@ -849,7 +849,7 @@
       {
         "date": "2025-11-11",
         "revenue": 5.38,
-        "cost": 2.0,
+        "cost": 6.59,
         "fees": 0.96,
         "orders": 1,
         "units": 1,
@@ -861,7 +861,7 @@
       {
         "date": "2025-11-12",
         "revenue": 13.38,
-        "cost": 17.61,
+        "cost": 4.74,
         "fees": 1.72,
         "orders": 1,
         "units": 3,
@@ -873,7 +873,7 @@
       {
         "date": "2025-11-14",
         "revenue": 5.38,
-        "cost": 2.0,
+        "cost": 6.59,
         "fees": 0.96,
         "orders": 1,
         "units": 1,
@@ -897,7 +897,7 @@
       {
         "date": "2025-11-16",
         "revenue": 34.76,
-        "cost": 17.32,
+        "cost": 12.64,
         "fees": 3.95,
         "orders": 1,
         "units": 6,
@@ -993,7 +993,7 @@
       {
         "date": "2025-12-03",
         "revenue": 46.8,
-        "cost": 28.16,
+        "cost": 32.75,
         "fees": 6.25,
         "orders": 4,
         "units": 4,
@@ -1017,7 +1017,7 @@
       {
         "date": "2025-12-05",
         "revenue": 91.9,
-        "cost": 68.3,
+        "cost": 64.31,
         "fees": 10.93,
         "orders": 4,
         "units": 8,
@@ -1053,7 +1053,7 @@
       {
         "date": "2025-12-09",
         "revenue": 28.07,
-        "cost": 14.19,
+        "cost": 9.9,
         "fees": 4.47,
         "orders": 4,
         "units": 5,
@@ -1113,7 +1113,7 @@
       {
         "date": "2025-12-15",
         "revenue": 40.97,
-        "cost": 13.48,
+        "cost": 18.07,
         "fees": 6.74,
         "orders": 5,
         "units": 8,
@@ -1185,7 +1185,7 @@
       {
         "date": "2025-12-22",
         "revenue": 4.46,
-        "cost": 5.87,
+        "cost": 1.58,
         "fees": 0.87,
         "orders": 1,
         "units": 1,
@@ -1293,7 +1293,7 @@
       {
         "date": "2026-01-16",
         "revenue": 5.38,
-        "cost": 2.0,
+        "cost": 6.59,
         "fees": 0.96,
         "orders": 1,
         "units": 1,
@@ -1305,7 +1305,7 @@
       {
         "date": "2026-01-17",
         "revenue": 10.96,
-        "cost": 4.0,
+        "cost": 8.59,
         "fees": 1.94,
         "orders": 2,
         "units": 2,
@@ -1389,7 +1389,7 @@
       {
         "date": "2026-01-31",
         "revenue": 10.13,
-        "cost": 3.58,
+        "cost": 8.17,
         "fees": 1.86,
         "orders": 2,
         "units": 2,
@@ -1425,7 +1425,7 @@
       {
         "date": "2026-02-05",
         "revenue": 4.75,
-        "cost": 1.58,
+        "cost": 6.17,
         "fees": 0.9,
         "orders": 1,
         "units": 1,
@@ -1497,7 +1497,7 @@
       {
         "date": "2026-02-23",
         "revenue": 9.5,
-        "cost": 3.16,
+        "cost": 7.75,
         "fees": 1.8,
         "orders": 2,
         "units": 2,
@@ -1521,7 +1521,7 @@
       {
         "date": "2026-02-27",
         "revenue": 9.84,
-        "cost": 7.87,
+        "cost": 8.17,
         "fees": 1.58,
         "orders": 1,
         "units": 2,
@@ -1581,7 +1581,7 @@
       {
         "date": "2026-03-08",
         "revenue": 57.44,
-        "cost": 33.52,
+        "cost": 38.11,
         "fees": 7.01,
         "orders": 3,
         "units": 6,
@@ -1605,7 +1605,7 @@
       {
         "date": "2026-03-10",
         "revenue": 16.31,
-        "cost": 5.58,
+        "cost": 10.17,
         "fees": 2.9,
         "orders": 3,
         "units": 3,
@@ -1617,7 +1617,7 @@
       {
         "date": "2026-03-12",
         "revenue": 9.5,
-        "cost": 3.16,
+        "cost": 12.34,
         "fees": 1.35,
         "orders": 1,
         "units": 2,
@@ -1641,7 +1641,7 @@
       {
         "date": "2026-03-15",
         "revenue": 111.5,
-        "cost": 146.75,
+        "cost": 39.5,
         "fees": 11.04,
         "orders": 1,
         "units": 25,
@@ -1665,7 +1665,7 @@
       {
         "date": "2026-03-18",
         "revenue": 4.46,
-        "cost": 5.87,
+        "cost": 1.58,
         "fees": 0.87,
         "orders": 1,
         "units": 1,
@@ -1677,7 +1677,7 @@
       {
         "date": "2026-03-19",
         "revenue": 14.46,
-        "cost": 9.03,
+        "cost": 4.74,
         "fees": 2.22,
         "orders": 1,
         "units": 3,
@@ -1749,7 +1749,7 @@
       {
         "date": "2026-04-12",
         "revenue": 82.26,
-        "cost": 57.15,
+        "cost": 48.57,
         "fees": 10.46,
         "orders": 5,
         "units": 7,
@@ -1773,7 +1773,7 @@
       {
         "date": "2026-04-15",
         "revenue": 6.22,
-        "cost": 4.66,
+        "cost": 2.32,
         "fees": 1.04,
         "orders": 1,
         "units": 1,
@@ -1809,7 +1809,7 @@
       {
         "date": "2026-04-19",
         "revenue": 5.38,
-        "cost": 2.0,
+        "cost": 6.59,
         "fees": 0.96,
         "orders": 1,
         "units": 1,
@@ -1881,7 +1881,7 @@
       {
         "date": "2026-05-03",
         "revenue": 10.96,
-        "cost": 4.0,
+        "cost": 8.59,
         "fees": 1.94,
         "orders": 2,
         "units": 2,
@@ -1893,7 +1893,7 @@
       {
         "date": "2026-05-08",
         "revenue": 30.44,
-        "cost": 19.74,
+        "cost": 11.16,
         "fees": 3.79,
         "orders": 2,
         "units": 6,
@@ -1929,7 +1929,7 @@
       {
         "date": "2026-05-16",
         "revenue": 22.59,
-        "cost": 25.06,
+        "cost": 7.9,
         "fees": 3.05,
         "orders": 2,
         "units": 5,
@@ -1953,7 +1953,7 @@
       {
         "date": "2026-05-18",
         "revenue": 17.56,
-        "cost": 6.64,
+        "cost": 11.23,
         "fees": 2.57,
         "orders": 2,
         "units": 3,
@@ -2001,7 +2001,7 @@
       {
         "date": "2026-05-30",
         "revenue": 9.5,
-        "cost": 3.16,
+        "cost": 7.75,
         "fees": 1.8,
         "orders": 2,
         "units": 2,
@@ -2025,7 +2025,7 @@
       {
         "date": "2026-06-03",
         "revenue": 4.46,
-        "cost": 5.87,
+        "cost": 1.58,
         "fees": 0.87,
         "orders": 1,
         "units": 1,
@@ -2073,7 +2073,7 @@
       {
         "date": "2026-06-09",
         "revenue": 10.84,
-        "cost": 3.9,
+        "cost": 8.49,
         "fees": 1.93,
         "orders": 2,
         "units": 2,
@@ -2133,7 +2133,7 @@
       {
         "date": "2026-06-17",
         "revenue": 14.25,
-        "cost": 4.74,
+        "cost": 18.51,
         "fees": 2.25,
         "orders": 2,
         "units": 3,
@@ -2157,7 +2157,7 @@
       {
         "date": "2026-06-22",
         "revenue": 4.75,
-        "cost": 1.58,
+        "cost": 6.17,
         "fees": 0.9,
         "orders": 1,
         "units": 1,
@@ -2193,7 +2193,7 @@
       {
         "date": "2026-06-26",
         "revenue": 11.8,
-        "cost": 6.66,
+        "cost": 4.32,
         "fees": 1.77,
         "orders": 1,
         "units": 2,
@@ -2241,7 +2241,7 @@
       {
         "date": "2026-06-30",
         "revenue": 14.25,
-        "cost": 4.74,
+        "cost": 18.51,
         "fees": 1.8,
         "orders": 1,
         "units": 3,
@@ -2265,7 +2265,7 @@
       {
         "date": "2026-07-02",
         "revenue": 5.38,
-        "cost": 2.0,
+        "cost": 6.59,
         "fees": 0.96,
         "orders": 1,
         "units": 1,
@@ -2277,7 +2277,7 @@
       {
         "date": "2026-07-03",
         "revenue": 4.46,
-        "cost": 5.87,
+        "cost": 1.58,
         "fees": 0.87,
         "orders": 1,
         "units": 1,
@@ -2289,7 +2289,7 @@
       {
         "date": "2026-07-05",
         "revenue": 10.13,
-        "cost": 3.58,
+        "cost": 8.17,
         "fees": 1.86,
         "orders": 2,
         "units": 2,
@@ -2313,7 +2313,7 @@
       {
         "date": "2026-07-08",
         "revenue": 14.12,
-        "cost": 8.87,
+        "cost": 9.17,
         "fees": 2.69,
         "orders": 3,
         "units": 3,
@@ -2373,7 +2373,7 @@
       {
         "date": "2026-07-18",
         "revenue": 4.75,
-        "cost": 1.58,
+        "cost": 6.17,
         "fees": 0.9,
         "orders": 1,
         "units": 1,
@@ -2397,7 +2397,7 @@
       {
         "date": "2026-07-22",
         "revenue": 9.71,
-        "cost": 7.45,
+        "cost": 3.16,
         "fees": 1.57,
         "orders": 1,
         "units": 2,
@@ -2433,7 +2433,7 @@
       {
         "date": "2026-07-27",
         "revenue": 46.52,
-        "cost": 31.29,
+        "cost": 27.0,
         "fees": 6.22,
         "orders": 4,
         "units": 4,
@@ -2457,7 +2457,7 @@
       {
         "date": "2026-07-30",
         "revenue": 5.38,
-        "cost": 2.0,
+        "cost": 6.59,
         "fees": 0.96,
         "orders": 1,
         "units": 1,
@@ -2481,7 +2481,7 @@
       {
         "date": "2026-08-05",
         "revenue": 20.66,
-        "cost": 7.16,
+        "cost": 16.34,
         "fees": 2.61,
         "orders": 1,
         "units": 4,
@@ -2517,7 +2517,7 @@
       {
         "date": "2026-08-10",
         "revenue": 11.16,
-        "cost": 4.0,
+        "cost": 8.59,
         "fees": 1.71,
         "orders": 1,
         "units": 2,
@@ -2565,7 +2565,7 @@
       {
         "date": "2026-08-16",
         "revenue": 4.75,
-        "cost": 1.58,
+        "cost": 6.17,
         "fees": 0.9,
         "orders": 1,
         "units": 1,
@@ -2577,7 +2577,7 @@
       {
         "date": "2026-08-17",
         "revenue": 16.15,
-        "cost": 10.0,
+        "cost": 14.59,
         "fees": 2.88,
         "orders": 3,
         "units": 3,
@@ -2589,7 +2589,7 @@
       {
         "date": "2026-08-18",
         "revenue": 19.0,
-        "cost": 6.32,
+        "cost": 24.68,
         "fees": 2.25,
         "orders": 1,
         "units": 4,
@@ -2601,7 +2601,7 @@
       {
         "date": "2026-08-19",
         "revenue": 5.58,
-        "cost": 2.0,
+        "cost": 6.59,
         "fees": 0.98,
         "orders": 1,
         "units": 1,
@@ -2613,7 +2613,7 @@
       {
         "date": "2026-08-21",
         "revenue": 5.58,
-        "cost": 2.0,
+        "cost": 6.59,
         "fees": 0.98,
         "orders": 1,
         "units": 1,
@@ -2649,7 +2649,7 @@
       {
         "date": "2026-08-26",
         "revenue": 19.83,
-        "cost": 6.74,
+        "cost": 11.33,
         "fees": 3.23,
         "orders": 3,
         "units": 4,
@@ -2673,7 +2673,7 @@
       {
         "date": "2026-08-29",
         "revenue": 15.72,
-        "cost": 14.06,
+        "cost": 5.48,
         "fees": 2.39,
         "orders": 2,
         "units": 3,
@@ -2709,7 +2709,7 @@
       {
         "date": "2026-09-05",
         "revenue": 4.75,
-        "cost": 1.58,
+        "cost": 6.17,
         "fees": 0.9,
         "orders": 1,
         "units": 1,
@@ -2733,7 +2733,7 @@
       {
         "date": "2026-09-08",
         "revenue": 5.58,
-        "cost": 2.0,
+        "cost": 6.59,
         "fees": 0.98,
         "orders": 1,
         "units": 1,
@@ -2793,7 +2793,7 @@
       {
         "date": "2026-09-27",
         "revenue": 42.49,
-        "cost": 26.02,
+        "cost": 21.73,
         "fees": 5.14,
         "orders": 2,
         "units": 3,
@@ -2817,7 +2817,7 @@
       {
         "date": "2026-10-08",
         "revenue": 10.97,
-        "cost": 10.53,
+        "cost": 3.9,
         "fees": 1.94,
         "orders": 2,
         "units": 2,
@@ -2877,7 +2877,7 @@
       {
         "date": "2026-10-18",
         "revenue": 5.58,
-        "cost": 2.0,
+        "cost": 6.59,
         "fees": 0.98,
         "orders": 1,
         "units": 1,
@@ -2901,7 +2901,7 @@
       {
         "date": "2026-10-21",
         "revenue": 9.5,
-        "cost": 11.74,
+        "cost": 3.16,
         "fees": 1.8,
         "orders": 2,
         "units": 2,
@@ -2925,7 +2925,7 @@
       {
         "date": "2026-10-24",
         "revenue": 4.75,
-        "cost": 1.58,
+        "cost": 6.17,
         "fees": 0.9,
         "orders": 1,
         "units": 1,
@@ -2973,7 +2973,7 @@
       {
         "date": "2026-11-13",
         "revenue": 9.5,
-        "cost": 3.16,
+        "cost": 12.34,
         "fees": 1.8,
         "orders": 2,
         "units": 2,
@@ -2985,7 +2985,7 @@
       {
         "date": "2026-11-14",
         "revenue": 9.5,
-        "cost": 11.74,
+        "cost": 3.16,
         "fees": 1.35,
         "orders": 1,
         "units": 2,
@@ -3021,7 +3021,7 @@
       {
         "date": "2026-11-22",
         "revenue": 5.58,
-        "cost": 2.0,
+        "cost": 6.59,
         "fees": 0.98,
         "orders": 1,
         "units": 1,
@@ -3045,7 +3045,7 @@
       {
         "date": "2026-11-25",
         "revenue": 4.75,
-        "cost": 5.87,
+        "cost": 1.58,
         "fees": 0.9,
         "orders": 1,
         "units": 1,
@@ -3074,8 +3074,8 @@
         "orders": 1,
         "units": 1,
         "unmapped_units": 0,
-        "shipped": 0,
-        "paid": 1,
+        "shipped": 1,
+        "paid": 0,
         "unpaid": 0
       },
       {
@@ -3117,7 +3117,7 @@
       {
         "date": "2026-12-02",
         "revenue": 38.43,
-        "cost": 28.39,
+        "cost": 19.15,
         "fees": 4.55,
         "orders": 2,
         "units": 2,
@@ -3128,24 +3128,37 @@
       },
       {
         "date": "2026-12-03",
-        "revenue": 12.44,
-        "cost": 9.32,
-        "fees": 1.63,
-        "orders": 1,
+        "revenue": 57.18,
+        "cost": 37.02,
+        "fees": 6.78,
+        "orders": 3,
+        "units": 4,
+        "unmapped_units": 0,
+        "shipped": 0,
+        "paid": 3,
+        "unpaid": 0
+      },
+      {
+        "date": "2026-12-04",
+        "revenue": 10.04,
+        "cost": 12.46,
+        "fees": 1.85,
+        "orders": 2,
         "units": 2,
         "unmapped_units": 0,
         "shipped": 0,
-        "paid": 1,
+        "paid": 2,
         "unpaid": 0
       }
     ],
     "products": [
-      "Phish Donut Trout vinyl Stickers, Phish Concert Design, Vinyl Decal, Laptop Sticker, Water Bottle Decal, Music Festival",
       "Deadhead Bigfoot Kiss-Cut Stickers | Grateful Dead Inspired Vinyl Decals for Laptops, Water Bottles, Gifts, and Party Favors",
+      "Stand up Bass or Cello, Bluegrass, Musical Bear Stickers: Whimsical Decor for Music Lovers, Gifts for Nature Enthusiasts, Laptop Decals",
+      "Phish Donut Trout vinyl Stickers, Phish Concert Design, Vinyl Decal, Laptop Sticker, Water Bottle Decal, Music Festival",
+      "Sunwashed Phish Fish embroidered Rope Cap | Golf Hat | Fish Lover&#39;s Hat | Fishing hat | Trout / Redfish Hat",
       "BMFS Tie-Dye Tee",
       "Best Clockmaker on Mars Shirt Comfort Colors",
       "Vinyl Yeti Stickers - Goose Band Inspired Deadhead Yeti Song Music Lover, Yeti Sticker, Laptop Decal, Vinyl Sticker, Water Bottle Sticker",
-      "Sunwashed Phish Fish embroidered Rope Cap | Golf Hat | Fish Lover&#39;s Hat | Fishing hat | Trout / Redfish Hat",
       "Phish Fish Sun Hoodie | Phishing Hoodie | Fishman Donut | Phish Donut | Fishing Hoodie UPF  50+ Protection",
       "BMFS Train Graphic T-Shirt, Billy Strings Inspired Design, Unisex Tee, Casual Wear, Gift for Train Lovers, Everyday Comfort,",
       "Donut Pattern Pickleball Paddle | Phish Paddle Set with Balls",
@@ -3159,7 +3172,6 @@
       "Frog Playing Fiddle or Violin Sticker | Cute Art Decals, Laptop Stickers, Frog Lovers Gifts, Nature Wall Decor, Fun Gift",
       "Voodoo Alligator Vinyl Kiss-Cut Stickers | Fun Laptop D\u00e9cor, Unique Gift for Animal Lovers, Halloween Party Favors, Creative Scrapbooking",
       "Dancing Cryptids - Grateful Dead Inspired",
-      "Stand up Bass or Cello, Bluegrass, Musical Bear Stickers: Whimsical Decor for Music Lovers, Gifts for Nature Enthusiasts, Laptop Decals",
       "Music Lover Sticker, Grateful Dead Sticker, Skeleton Sticker, Widespread Panic Decal, Jam Band Gift, Hippie Sticker, Laptop Decal, Guitar",
       "BMFS Train Graphic T-Shirt, Billy Strings Inspired Design, Unisex Tee, Casual Wear, Gift for Train Lovers, Everyday Comfort,",
       "Jazz Band Alligator New Orleans Stickers, Fun Vinyl Decals for Music Lovers, Laptop Stickers, Unique Gift, Home Decor, Party Favors",
@@ -3239,7 +3251,7 @@
       ],
       [
         "2025-08-03",
-        11,
+        12,
         8.25,
         4.07,
         2
@@ -3323,9 +3335,9 @@
       ],
       [
         "2025-08-30",
-        1,
+        0,
         11.16,
-        5.9,
+        -3.28,
         2
       ],
       [
@@ -3358,14 +3370,14 @@
       ],
       [
         "2025-09-04",
-        16,
+        1,
         4.75,
-        2.52,
+        -1.77,
         1
       ],
       [
         "2025-09-04",
-        19,
+        17,
         4.75,
         2.52,
         1
@@ -3435,23 +3447,23 @@
       ],
       [
         "2025-09-16",
-        1,
+        0,
         4.85,
-        2.19,
+        -2.4,
         1
       ],
       [
         "2025-09-18",
-        16,
-        8.04,
-        3.92,
+        1,
+        11.16,
+        5.9,
         2
       ],
       [
         "2025-09-18",
-        19,
-        11.16,
-        5.9,
+        17,
+        8.04,
+        3.92,
         2
       ],
       [
@@ -3463,7 +3475,7 @@
       ],
       [
         "2025-09-19",
-        16,
+        17,
         5.49,
         2.45,
         1
@@ -3498,9 +3510,9 @@
       ],
       [
         "2025-09-20",
-        19,
+        1,
         4.75,
-        2.52,
+        -1.77,
         1
       ],
       [
@@ -3526,7 +3538,7 @@
       ],
       [
         "2025-09-26",
-        9,
+        10,
         32.46,
         9.45,
         1
@@ -3547,23 +3559,23 @@
       ],
       [
         "2025-09-28",
-        19,
+        1,
         4.11,
         2.1,
         1
       ],
       [
         "2025-10-01",
-        15,
+        16,
         4.75,
         2.52,
         1
       ],
       [
         "2025-10-02",
-        1,
+        0,
         4.46,
-        -2.03,
+        2.26,
         1
       ],
       [
@@ -3589,7 +3601,7 @@
       ],
       [
         "2025-10-15",
-        19,
+        1,
         5.38,
         2.67,
         1
@@ -3624,9 +3636,9 @@
       ],
       [
         "2025-11-01",
-        1,
+        0,
         22.3,
-        -9.37,
+        12.08,
         5
       ],
       [
@@ -3638,7 +3650,7 @@
       ],
       [
         "2025-11-05",
-        11,
+        12,
         5.38,
         2.67,
         1
@@ -3687,7 +3699,7 @@
       ],
       [
         "2025-11-10",
-        16,
+        17,
         4.91,
         2.82,
         1
@@ -3701,23 +3713,23 @@
       ],
       [
         "2025-11-11",
-        1,
+        0,
         5.38,
-        2.67,
+        -1.92,
         1
       ],
       [
         "2025-11-12",
-        1,
+        0,
         13.38,
-        -5.7,
+        7.17,
         3
       ],
       [
         "2025-11-14",
-        1,
+        0,
         5.38,
-        2.67,
+        -1.92,
         1
       ],
       [
@@ -3729,9 +3741,9 @@
       ],
       [
         "2025-11-16",
-        0,
+        2,
         34.76,
-        13.74,
+        18.42,
         6
       ],
       [
@@ -3771,14 +3783,14 @@
       ],
       [
         "2025-11-30",
-        1,
+        0,
         6.09,
         2.99,
         1
       ],
       [
         "2025-11-30",
-        16,
+        17,
         4.91,
         2.82,
         1
@@ -3820,7 +3832,7 @@
       ],
       [
         "2025-12-02",
-        4,
+        6,
         4.75,
         2.52,
         1
@@ -3841,14 +3853,14 @@
       ],
       [
         "2025-12-03",
-        1,
+        0,
         5.38,
-        2.67,
+        -1.92,
         1
       ],
       [
         "2025-12-03",
-        19,
+        1,
         6.09,
         2.99,
         1
@@ -3869,35 +3881,35 @@
       ],
       [
         "2025-12-04",
-        4,
-        9.5,
-        5.04,
-        2
-      ],
-      [
-        "2025-12-04",
-        19,
+        1,
         5.38,
         2.67,
         1
       ],
       [
-        "2025-12-05",
-        0,
-        4.75,
-        2.52,
-        1
-      ],
-      [
-        "2025-12-05",
-        1,
-        8.92,
-        -3.87,
+        "2025-12-04",
+        6,
+        9.5,
+        5.04,
         2
       ],
       [
         "2025-12-05",
-        15,
+        0,
+        8.92,
+        4.71,
+        2
+      ],
+      [
+        "2025-12-05",
+        2,
+        4.75,
+        -2.07,
+        1
+      ],
+      [
+        "2025-12-05",
+        16,
         4.75,
         2.52,
         1
@@ -3925,7 +3937,7 @@
       ],
       [
         "2025-12-07",
-        4,
+        6,
         6.22,
         3.11,
         1
@@ -3939,21 +3951,21 @@
       ],
       [
         "2025-12-08",
-        4,
+        6,
         4.75,
         2.52,
         1
       ],
       [
         "2025-12-09",
-        1,
+        0,
         4.46,
-        -2.03,
+        2.26,
         1
       ],
       [
         "2025-12-09",
-        4,
+        6,
         5.58,
         2.85,
         1
@@ -3974,28 +3986,28 @@
       ],
       [
         "2025-12-10",
-        4,
+        6,
         5.58,
         2.85,
         1
       ],
       [
         "2025-12-11",
-        4,
+        6,
         4.75,
         2.52,
         1
       ],
       [
         "2025-12-11",
-        9,
+        10,
         30.75,
         9.14,
         1
       ],
       [
         "2025-12-12",
-        4,
+        6,
         10.33,
         5.37,
         2
@@ -4009,7 +4021,7 @@
       ],
       [
         "2025-12-13",
-        4,
+        6,
         9.5,
         5.24,
         2
@@ -4023,21 +4035,21 @@
       ],
       [
         "2025-12-15",
-        0,
+        2,
         4.75,
-        2.52,
+        -2.07,
         1
       ],
       [
         "2025-12-15",
-        4,
+        6,
         10.33,
         5.37,
         2
       ],
       [
         "2025-12-15",
-        17,
+        18,
         5.25,
         2.97,
         1
@@ -4072,7 +4084,7 @@
       ],
       [
         "2025-12-16",
-        4,
+        6,
         6.22,
         3.11,
         1
@@ -4100,7 +4112,7 @@
       ],
       [
         "2025-12-18",
-        10,
+        11,
         23.2,
         3.59,
         1
@@ -4128,14 +4140,14 @@
       ],
       [
         "2025-12-22",
-        1,
+        0,
         4.46,
-        -2.03,
+        2.26,
         1
       ],
       [
         "2025-12-23",
-        16,
+        17,
         4.91,
         2.82,
         1
@@ -4177,7 +4189,7 @@
       ],
       [
         "2026-01-12",
-        4,
+        6,
         4.75,
         2.52,
         1
@@ -4191,16 +4203,16 @@
       ],
       [
         "2026-01-16",
-        1,
+        0,
         5.38,
-        2.67,
+        -1.92,
         1
       ],
       [
         "2026-01-17",
-        1,
+        0,
         5.38,
-        2.67,
+        -1.92,
         1
       ],
       [
@@ -4212,7 +4224,7 @@
       ],
       [
         "2026-01-18",
-        16,
+        17,
         14.73,
         8.87,
         3
@@ -4233,7 +4245,7 @@
       ],
       [
         "2026-01-19",
-        0,
+        2,
         5.58,
         2.85,
         1
@@ -4268,9 +4280,9 @@
       ],
       [
         "2026-01-31",
-        1,
+        0,
         5.38,
-        2.67,
+        -1.92,
         1
       ],
       [
@@ -4296,14 +4308,14 @@
       ],
       [
         "2026-02-05",
-        0,
+        2,
         4.75,
-        2.52,
+        -2.07,
         1
       ],
       [
         "2026-02-12",
-        15,
+        16,
         4.75,
         2.52,
         1
@@ -4331,16 +4343,16 @@
       ],
       [
         "2026-02-19",
-        10,
+        11,
         69.6,
         11.16,
         3
       ],
       [
         "2026-02-23",
-        0,
+        2,
         4.75,
-        2.52,
+        -2.07,
         1
       ],
       [
@@ -4352,16 +4364,16 @@
       ],
       [
         "2026-02-25",
-        19,
+        1,
         4.11,
         2.1,
         1
       ],
       [
         "2026-02-27",
-        1,
+        0,
         9.84,
-        0.64,
+        0.34,
         2
       ],
       [
@@ -4380,7 +4392,7 @@
       ],
       [
         "2026-03-05",
-        1,
+        0,
         6.09,
         2.99,
         1
@@ -4401,14 +4413,14 @@
       ],
       [
         "2026-03-08",
-        1,
+        0,
         5.38,
-        2.67,
+        -1.92,
         1
       ],
       [
         "2026-03-08",
-        4,
+        6,
         9.5,
         5.24,
         2
@@ -4429,16 +4441,16 @@
       ],
       [
         "2026-03-09",
-        16,
+        17,
         6.18,
         3.39,
         1
       ],
       [
         "2026-03-10",
-        1,
+        0,
         5.38,
-        2.67,
+        -1.92,
         1
       ],
       [
@@ -4457,28 +4469,28 @@
       ],
       [
         "2026-03-12",
-        0,
+        2,
         9.5,
-        5.24,
+        -3.94,
         2
       ],
       [
         "2026-03-13",
-        4,
+        6,
         6.22,
         3.11,
         1
       ],
       [
         "2026-03-15",
-        1,
+        0,
         111.5,
-        -46.04,
+        61.21,
         25
       ],
       [
         "2026-03-17",
-        1,
+        0,
         6.09,
         2.99,
         1
@@ -4492,16 +4504,16 @@
       ],
       [
         "2026-03-18",
-        1,
+        0,
         4.46,
-        -2.03,
+        2.26,
         1
       ],
       [
         "2026-03-19",
-        1,
+        0,
         4.46,
-        -2.03,
+        2.26,
         1
       ],
       [
@@ -4520,7 +4532,7 @@
       ],
       [
         "2026-03-25",
-        17,
+        18,
         5.25,
         2.97,
         1
@@ -4548,7 +4560,7 @@
       ],
       [
         "2026-04-07",
-        4,
+        6,
         14.25,
         7.96,
         3
@@ -4576,21 +4588,21 @@
       ],
       [
         "2026-04-12",
-        1,
+        0,
         8.92,
-        -4.07,
+        4.51,
         2
       ],
       [
         "2026-04-12",
-        14,
+        15,
         29.15,
         7.61,
         1
       ],
       [
         "2026-04-12",
-        15,
+        16,
         4.75,
         2.52,
         1
@@ -4618,23 +4630,23 @@
       ],
       [
         "2026-04-13",
-        4,
+        6,
         14.25,
         7.96,
         3
       ],
       [
         "2026-04-13",
-        14,
+        15,
         29.15,
         7.61,
         1
       ],
       [
         "2026-04-15",
-        0,
+        2,
         6.22,
-        0.77,
+        3.11,
         1
       ],
       [
@@ -4653,9 +4665,9 @@
       ],
       [
         "2026-04-19",
-        1,
+        0,
         5.38,
-        2.67,
+        -1.92,
         1
       ],
       [
@@ -4674,7 +4686,7 @@
       ],
       [
         "2026-04-27",
-        10,
+        11,
         46.4,
         7.37,
         2
@@ -4688,16 +4700,16 @@
       ],
       [
         "2026-05-01",
-        1,
+        0,
         6.09,
         2.99,
         1
       ],
       [
         "2026-05-03",
-        1,
+        0,
         5.38,
-        2.67,
+        -1.92,
         1
       ],
       [
@@ -4709,37 +4721,37 @@
       ],
       [
         "2026-05-08",
-        1,
+        0,
         8.92,
-        -3.87,
+        4.71,
         2
       ],
       [
         "2026-05-08",
-        11,
+        12,
         21.52,
         11.28,
         4
       ],
       [
         "2026-05-12",
-        11,
+        12,
         8.92,
         4.71,
         2
       ],
       [
         "2026-05-14",
-        1,
+        0,
         12.18,
         6.18,
         2
       ],
       [
         "2026-05-16",
-        1,
+        0,
         17.84,
-        -7.53,
+        9.63,
         4
       ],
       [
@@ -4751,21 +4763,21 @@
       ],
       [
         "2026-05-17",
-        1,
+        0,
         30.45,
         15.76,
         5
       ],
       [
         "2026-05-18",
-        1,
+        0,
         17.56,
-        8.85,
+        4.26,
         3
       ],
       [
         "2026-05-19",
-        1,
+        0,
         12.18,
         6.18,
         2
@@ -4821,9 +4833,9 @@
       ],
       [
         "2026-05-30",
-        0,
+        2,
         4.75,
-        2.52,
+        -2.07,
         1
       ],
       [
@@ -4842,9 +4854,9 @@
       ],
       [
         "2026-06-03",
-        1,
+        0,
         4.46,
-        -2.03,
+        2.26,
         1
       ],
       [
@@ -4863,7 +4875,7 @@
       ],
       [
         "2026-06-08",
-        14,
+        15,
         29.15,
         7.61,
         1
@@ -4885,15 +4897,15 @@
       [
         "2026-06-09",
         0,
-        4.75,
-        2.52,
+        6.09,
+        2.99,
         1
       ],
       [
         "2026-06-09",
-        1,
-        6.09,
-        2.99,
+        2,
+        4.75,
+        -2.07,
         1
       ],
       [
@@ -4919,7 +4931,7 @@
       ],
       [
         "2026-06-13",
-        0,
+        2,
         5.58,
         2.85,
         1
@@ -4933,21 +4945,21 @@
       ],
       [
         "2026-06-16",
-        1,
+        0,
         6.09,
         2.99,
         1
       ],
       [
         "2026-06-17",
-        0,
+        2,
         14.25,
-        7.76,
+        -6.01,
         3
       ],
       [
         "2026-06-21",
-        4,
+        6,
         5.58,
         2.85,
         1
@@ -4961,9 +4973,9 @@
       ],
       [
         "2026-06-22",
-        0,
+        2,
         4.75,
-        2.52,
+        -2.07,
         1
       ],
       [
@@ -4975,21 +4987,21 @@
       ],
       [
         "2026-06-25",
-        0,
+        2,
         5.58,
         2.85,
         1
       ],
       [
         "2026-06-26",
-        0,
+        2,
         11.8,
-        3.62,
+        5.96,
         2
       ],
       [
         "2026-06-27",
-        17,
+        18,
         5.25,
         2.97,
         1
@@ -5003,7 +5015,7 @@
       ],
       [
         "2026-06-28",
-        0,
+        2,
         5.58,
         2.85,
         1
@@ -5024,14 +5036,14 @@
       ],
       [
         "2026-06-29",
-        0,
+        2,
         5.58,
         2.85,
         1
       ],
       [
         "2026-06-29",
-        17,
+        18,
         6.87,
         3.7,
         1
@@ -5045,56 +5057,56 @@
       ],
       [
         "2026-06-30",
-        0,
+        2,
         14.25,
-        7.96,
+        -5.81,
         3
       ],
       [
         "2026-07-01",
-        14,
+        15,
         29.15,
         7.61,
         1
       ],
       [
         "2026-07-02",
-        1,
+        0,
         5.38,
-        2.67,
+        -1.92,
         1
       ],
       [
         "2026-07-03",
-        1,
+        0,
         4.46,
-        -2.03,
+        2.26,
         1
       ],
       [
         "2026-07-05",
-        1,
+        0,
         5.38,
-        2.67,
+        -1.92,
         1
       ],
       [
         "2026-07-05",
-        4,
+        6,
         4.75,
         2.52,
         1
       ],
       [
         "2026-07-06",
-        0,
+        2,
         11.16,
         5.9,
         2
       ],
       [
         "2026-07-06",
-        14,
+        15,
         29.15,
         7.61,
         1
@@ -5102,15 +5114,15 @@
       [
         "2026-07-08",
         0,
-        4.75,
-        2.52,
+        4.46,
+        2.26,
         1
       ],
       [
         "2026-07-08",
-        1,
-        4.46,
-        -2.03,
+        2,
+        4.75,
+        -2.07,
         1
       ],
       [
@@ -5122,7 +5134,7 @@
       ],
       [
         "2026-07-10",
-        14,
+        15,
         29.15,
         7.61,
         1
@@ -5143,30 +5155,30 @@
       ],
       [
         "2026-07-16",
-        5,
+        3,
         46.4,
         15.58,
         1
       ],
       [
         "2026-07-18",
-        0,
+        2,
         4.75,
-        2.52,
+        -2.07,
         1
       ],
       [
         "2026-07-21",
-        1,
+        0,
         6.09,
         2.99,
         1
       ],
       [
         "2026-07-22",
-        1,
+        0,
         4.46,
-        -2.03,
+        2.26,
         1
       ],
       [
@@ -5178,14 +5190,14 @@
       ],
       [
         "2026-07-23",
-        4,
+        6,
         4.75,
         2.52,
         1
       ],
       [
         "2026-07-23",
-        14,
+        15,
         29.15,
         7.61,
         1
@@ -5220,9 +5232,9 @@
       ],
       [
         "2026-07-27",
-        1,
+        0,
         4.46,
-        -2.03,
+        2.26,
         1
       ],
       [
@@ -5248,35 +5260,35 @@
       ],
       [
         "2026-07-28",
-        11,
+        12,
         4.11,
         2.1,
         1
       ],
       [
         "2026-07-30",
-        1,
+        0,
         5.38,
-        2.67,
+        -1.92,
         1
       ],
       [
         "2026-08-02",
-        15,
+        16,
         4.75,
         2.52,
         1
       ],
       [
         "2026-08-05",
-        0,
+        2,
         20.66,
-        11.14,
+        1.96,
         4
       ],
       [
         "2026-08-06",
-        5,
+        3,
         39.99,
         9.78,
         1
@@ -5290,9 +5302,9 @@
       ],
       [
         "2026-08-10",
-        1,
+        0,
         5.58,
-        2.85,
+        -1.74,
         1
       ],
       [
@@ -5304,14 +5316,14 @@
       ],
       [
         "2026-08-11",
-        5,
+        3,
         39.99,
         9.78,
         1
       ],
       [
         "2026-08-14",
-        19,
+        1,
         6.09,
         2.99,
         1
@@ -5325,63 +5337,63 @@
       ],
       [
         "2026-08-15",
-        7,
+        8,
         26.22,
         10.88,
         1
       ],
       [
         "2026-08-16",
-        0,
+        2,
         4.75,
-        2.52,
+        -2.07,
         1
       ],
       [
         "2026-08-17",
         0,
         5.58,
-        2.85,
+        -1.74,
         1
       ],
       [
         "2026-08-17",
-        1,
+        2,
         5.58,
         2.85,
         1
       ],
       [
         "2026-08-17",
-        18,
+        19,
         4.99,
         -1.68,
         1
       ],
       [
         "2026-08-18",
-        0,
+        2,
         19.0,
-        10.68,
+        -7.68,
         4
       ],
       [
         "2026-08-19",
-        1,
+        0,
         5.58,
-        2.85,
+        -1.74,
         1
       ],
       [
         "2026-08-21",
-        1,
+        0,
         5.58,
-        2.85,
+        -1.74,
         1
       ],
       [
         "2026-08-22",
-        0,
+        2,
         5.58,
         2.85,
         1
@@ -5395,14 +5407,14 @@
       ],
       [
         "2026-08-26",
-        0,
+        2,
         4.75,
-        2.52,
+        -2.07,
         1
       ],
       [
         "2026-08-26",
-        15,
+        16,
         9.5,
         5.24,
         2
@@ -5416,126 +5428,126 @@
       ],
       [
         "2026-08-27",
-        19,
+        1,
         5.38,
         2.67,
         1
       ],
       [
         "2026-08-29",
-        1,
+        0,
         9.5,
-        -3.34,
+        5.24,
         2
       ],
       [
         "2026-08-29",
-        4,
+        6,
         6.22,
         3.11,
         1
       ],
       [
         "2026-08-30",
-        5,
+        3,
         39.99,
         14.77,
         1
       ],
       [
         "2026-09-04",
-        17,
+        18,
         4.91,
         2.82,
         1
       ],
       [
         "2026-09-04",
-        18,
+        19,
         4.99,
         -1.68,
         1
       ],
       [
         "2026-09-05",
-        0,
+        2,
         4.75,
-        2.52,
+        -2.07,
         1
       ],
       [
         "2026-09-07",
-        14,
+        15,
         29.15,
         7.61,
         1
       ],
       [
         "2026-09-08",
-        1,
+        0,
         5.58,
-        2.85,
+        -1.74,
         1
       ],
       [
         "2026-09-10",
-        16,
+        17,
         5.25,
         2.97,
         1
       ],
       [
         "2026-09-13",
-        4,
+        6,
         4.75,
         2.52,
         1
       ],
       [
         "2026-09-14",
-        5,
+        3,
         39.99,
         9.78,
         1
       ],
       [
         "2026-09-18",
-        14,
+        15,
         29.15,
         7.61,
         1
       ],
       [
         "2026-09-27",
-        1,
+        0,
         4.75,
-        -1.77,
+        2.52,
         1
       ],
       [
         "2026-09-27",
-        14,
+        15,
         32.99,
         11.09,
         1
       ],
       [
         "2026-09-27",
-        15,
+        16,
         4.75,
         2.52,
         1
       ],
       [
         "2026-10-02",
-        12,
+        13,
         29.99,
         9.77,
         1
       ],
       [
         "2026-10-02",
-        13,
+        14,
         10.08,
         -0.24,
         1
@@ -5543,243 +5555,292 @@
       [
         "2026-10-08",
         0,
-        6.22,
-        0.77,
+        4.75,
+        2.52,
         1
       ],
       [
         "2026-10-08",
-        1,
-        4.75,
-        -1.77,
+        2,
+        6.22,
+        3.11,
         1
       ],
       [
         "2026-10-09",
-        5,
+        3,
         39.99,
         14.77,
         1
       ],
       [
         "2026-10-13",
-        7,
+        8,
         28.72,
         11.9,
         1
       ],
       [
         "2026-10-15",
-        5,
+        3,
         39.99,
         9.78,
         1
       ],
       [
         "2026-10-16",
-        3,
+        5,
         38.22,
         15.9,
         1
       ],
       [
         "2026-10-16",
-        4,
+        6,
         5.58,
         2.85,
         1
       ],
       [
         "2026-10-18",
-        1,
+        0,
         5.58,
-        2.85,
+        -1.74,
         1
       ],
       [
         "2026-10-20",
-        0,
+        2,
         5.58,
         2.85,
         1
       ],
       [
         "2026-10-21",
-        1,
-        9.5,
-        -3.54,
-        2
-      ],
-      [
-        "2026-10-23",
-        1,
-        6.22,
-        3.11,
-        1
-      ],
-      [
-        "2026-10-24",
-        0,
-        4.75,
-        2.52,
-        1
-      ],
-      [
-        "2026-10-29",
-        0,
-        5.58,
-        2.85,
-        1
-      ],
-      [
-        "2026-11-06",
-        10,
-        23.2,
-        3.59,
-        1
-      ],
-      [
-        "2026-11-10",
-        4,
-        4.75,
-        2.52,
-        1
-      ],
-      [
-        "2026-11-10",
-        10,
-        162.4,
-        26.3,
-        7
-      ],
-      [
-        "2026-11-10",
-        11,
-        5.38,
-        2.67,
-        1
-      ],
-      [
-        "2026-11-13",
         0,
         9.5,
         5.04,
         2
       ],
       [
-        "2026-11-14",
-        1,
+        "2026-10-23",
+        0,
+        6.22,
+        3.11,
+        1
+      ],
+      [
+        "2026-10-24",
+        2,
+        4.75,
+        -2.07,
+        1
+      ],
+      [
+        "2026-10-29",
+        2,
+        5.58,
+        2.85,
+        1
+      ],
+      [
+        "2026-11-06",
+        11,
+        23.2,
+        3.59,
+        1
+      ],
+      [
+        "2026-11-10",
+        6,
+        4.75,
+        2.52,
+        1
+      ],
+      [
+        "2026-11-10",
+        11,
+        162.4,
+        26.3,
+        7
+      ],
+      [
+        "2026-11-10",
+        12,
+        5.38,
+        2.67,
+        1
+      ],
+      [
+        "2026-11-13",
+        2,
         9.5,
-        -3.34,
+        -4.14,
+        2
+      ],
+      [
+        "2026-11-14",
+        0,
+        9.5,
+        5.24,
         2
       ],
       [
         "2026-11-18",
-        9,
+        10,
         32.46,
         9.45,
         1
       ],
       [
         "2026-11-18",
-        10,
+        11,
         23.2,
         3.59,
         1
       ],
       [
         "2026-11-20",
-        2,
+        4,
         33.68,
         12.71,
         1
       ],
       [
         "2026-11-20",
-        8,
+        9,
         64.99,
         12.64,
         1
       ],
       [
         "2026-11-22",
-        1,
+        0,
         5.58,
-        2.85,
+        -1.74,
         1
       ],
       [
         "2026-11-24",
-        5,
+        3,
         39.99,
         9.78,
         1
       ],
       [
         "2026-11-25",
-        1,
+        0,
         4.75,
-        -1.77,
+        2.52,
         1
       ],
       [
         "2026-11-26",
-        7,
+        8,
         28.72,
         11.9,
         1
       ],
       [
         "2026-11-27",
-        6,
+        7,
         59.98,
         22.9,
         1
       ],
       [
         "2026-11-29",
-        5,
+        3,
         39.99,
         9.78,
         1
       ],
       [
         "2026-11-30",
-        4,
+        6,
         11.16,
         5.9,
         2
       ],
       [
         "2026-12-01",
-        3,
+        5,
         38.22,
         15.9,
         1
       ],
       [
         "2026-12-02",
-        1,
+        0,
         4.75,
-        -1.77,
+        2.52,
         1
       ],
       [
         "2026-12-02",
-        2,
+        4,
         33.68,
-        7.76,
+        12.71,
         1
       ],
       [
         "2026-12-03",
+        2,
+        17.19,
+        4.35,
+        3
+      ],
+      [
+        "2026-12-03",
+        3,
+        39.99,
+        9.78,
+        1
+      ],
+      [
+        "2026-12-04",
         0,
-        12.44,
-        1.74,
-        2
+        5.58,
+        -1.74,
+        1
+      ],
+      [
+        "2026-12-04",
+        1,
+        4.46,
+        -2.03,
+        1
       ]
     ],
     "orders": [
+      {
+        "date": "2026-12-04",
+        "products": "Deadhead Bigfoot Kiss-Cut Stickers | Grateful Dead Inspired Vinyl Decals for Laptops, Water Bottles, Gifts, and Party Favors",
+        "units": 1,
+        "status": "paid",
+        "amount": 10.56
+      },
+      {
+        "date": "2026-12-04",
+        "products": "Stand up Bass or Cello, Bluegrass, Musical Bear Stickers: Whimsical Decor for Music Lovers, Gifts for Nature Enthusiasts, Laptop Decals",
+        "units": 1,
+        "status": "paid",
+        "amount": 9.52
+      },
+      {
+        "date": "2026-12-03",
+        "products": "Phish Donut Trout vinyl Stickers, Phish Concert Design, Vinyl Decal, Laptop Sticker, Water Bottle Decal, Music Festival",
+        "units": 1,
+        "status": "paid",
+        "amount": 9.6
+      },
+      {
+        "date": "2026-12-03",
+        "products": "Sunwashed Phish Fish embroidered Rope Cap | Golf Hat | Fish Lover&#39;s Hat | Fishing hat | Trout / Redfish Hat",
+        "units": 1,
+        "status": "paid",
+        "amount": 47.73
+      },
       {
         "date": "2026-12-03",
         "products": "Phish Donut Trout vinyl Stickers, Phish Concert Design, Vinyl Decal, Laptop Sticker, Water Bottle Decal, Music Festival",
@@ -5826,7 +5887,7 @@
         "date": "2026-11-27",
         "products": "Phish Fish Sun Hoodie | Phishing Hoodie | Fishman Donut | Phish Donut | Fishing Hoodie UPF  50+ Protection",
         "units": 1,
-        "status": "paid",
+        "status": "shipped",
         "amount": 77.32
       },
       {
@@ -8157,6 +8218,50 @@
   },
   "tax": {
     "orders": [
+      {
+        "date": "2026-12-04",
+        "state": "AK",
+        "country": "US",
+        "items": 5.58,
+        "discount": 0,
+        "shipping": 4.29,
+        "tax": 0.69,
+        "total": 10.56,
+        "refunds": 0
+      },
+      {
+        "date": "2026-12-04",
+        "state": "IL",
+        "country": "US",
+        "items": 4.46,
+        "discount": 0,
+        "shipping": 4.29,
+        "tax": 0.77,
+        "total": 9.52,
+        "refunds": 0
+      },
+      {
+        "date": "2026-12-03",
+        "state": "ME",
+        "country": "US",
+        "items": 4.75,
+        "discount": 0,
+        "shipping": 4.59,
+        "tax": 0.26,
+        "total": 9.6,
+        "refunds": 0
+      },
+      {
+        "date": "2026-12-03",
+        "state": "CT",
+        "country": "US",
+        "items": 39.99,
+        "discount": 0,
+        "shipping": 4.89,
+        "tax": 2.85,
+        "total": 47.73,
+        "refunds": 0
+      },
       {
         "date": "2026-12-03",
         "state": "PA",
