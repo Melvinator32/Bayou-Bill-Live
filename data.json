@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:49:19",
+  "generated_at": "2026-12-05T20:31:15",
   "currency": "USD",
   "window": {
     "start": "2026-11-08",
@@ -8,31 +8,31 @@
   },
   "kpis": {
     "revenue": {
-      "value": 774.83,
+      "value": 814.82,
       "prior": 172.92
     },
     "orders": {
-      "value": 28,
+      "value": 29,
       "prior": 12
     },
     "avg_order_value": {
-      "value": 27.67,
+      "value": 28.1,
       "prior": 14.41
     },
     "product_cost": {
-      "value": 471.27,
+      "value": 497.48,
       "prior": 90.86
     },
     "fees": {
-      "value": 86.21,
+      "value": 90.46,
       "prior": 21.83
     },
     "profit": {
-      "value": 217.35,
+      "value": 226.88,
       "prior": 60.23
     },
     "margin": {
-      "value": 28.1,
+      "value": 27.8,
       "prior": 34.8
     }
   },
@@ -147,7 +147,7 @@
     },
     {
       "date": "2026-12-05",
-      "revenue": 28.72
+      "revenue": 68.71
     }
   ],
   "monthly": [
@@ -208,22 +208,22 @@
     },
     {
       "month": "2026-12",
-      "revenue": 238.8,
-      "profit": 78.57
+      "revenue": 278.79,
+      "profit": 88.35
     }
   ],
   "top_products": [
+    {
+      "name": "Sunwashed Phish Fish embroidered Rope Cap | Golf Hat | Fish Lover&#39;s Hat | Fishing hat | Trout / Redfish Hat",
+      "revenue": 199.95,
+      "profit": 48.9,
+      "units": 5
+    },
     {
       "name": "Alligator Second Line New Orleans Glass, 10oz, Mardi Gras Gift, Bachelor party gift, Unique Gift for whiskey Lovers, Party Glass",
       "revenue": 185.6,
       "profit": 29.89,
       "units": 8
-    },
-    {
-      "name": "Sunwashed Phish Fish embroidered Rope Cap | Golf Hat | Fish Lover&#39;s Hat | Fishing hat | Trout / Redfish Hat",
-      "revenue": 159.96,
-      "profit": 39.12,
-      "units": 4
     },
     {
       "name": "BMFS Tie-Dye Tee",
@@ -251,11 +251,18 @@
     }
   ],
   "fulfillment": {
-    "shipped": 17,
+    "shipped": 18,
     "paid": 11,
     "unpaid": 0
   },
   "recent_orders": [
+    {
+      "date": "2026-12-05",
+      "products": "Sunwashed Phish Fish embroidered Rope Cap | Golf Hat | Fish Lover&#39;s Hat | Fishing hat | Trout / Redfish Hat",
+      "units": 1,
+      "status": "paid",
+      "amount": 44.88
+    },
     {
       "date": "2026-12-05",
       "products": "BMFS Train Graphic T-Shirt, Billy Strings Inspired Design, Unisex Tee, Casual Wear, Gift for Train Lovers, Everyday Comfort,",
@@ -267,7 +274,7 @@
       "date": "2026-12-04",
       "products": "Deadhead Bigfoot Kiss-Cut Stickers | Grateful Dead Inspired Vinyl Decals for Laptops, Water Bottles, Gifts, and Party Favors",
       "units": 1,
-      "status": "paid",
+      "status": "shipped",
       "amount": 10.56
     },
     {
@@ -318,13 +325,6 @@
       "units": 1,
       "status": "shipped",
       "amount": 9.95
-    },
-    {
-      "date": "2026-12-02",
-      "products": "BMFS Tie-Dye Tee",
-      "units": 1,
-      "status": "paid",
-      "amount": 41.24
     }
   ],
   "unmapped_units": 0,
@@ -3146,27 +3146,27 @@
         "orders": 4,
         "units": 4,
         "unmapped_units": 0,
-        "shipped": 0,
-        "paid": 4,
+        "shipped": 1,
+        "paid": 3,
         "unpaid": 0
       },
       {
         "date": "2026-12-05",
-        "revenue": 28.72,
-        "cost": 17.88,
-        "fees": 3.18,
-        "orders": 1,
-        "units": 1,
+        "revenue": 68.71,
+        "cost": 44.09,
+        "fees": 7.43,
+        "orders": 2,
+        "units": 2,
         "unmapped_units": 0,
         "shipped": 0,
-        "paid": 1,
+        "paid": 2,
         "unpaid": 0
       }
     ],
     "products": [
+      "Sunwashed Phish Fish embroidered Rope Cap | Golf Hat | Fish Lover&#39;s Hat | Fishing hat | Trout / Redfish Hat",
       "BMFS Train Graphic T-Shirt, Billy Strings Inspired Design, Unisex Tee, Casual Wear, Gift for Train Lovers, Everyday Comfort,",
       "BMFS Frog Fiddler on Mushroom T-shirt | BMFS Violin Playing Frog Shirt",
-      "Sunwashed Phish Fish embroidered Rope Cap | Golf Hat | Fish Lover&#39;s Hat | Fishing hat | Trout / Redfish Hat",
       "Deadhead Bigfoot Kiss-Cut Stickers | Grateful Dead Inspired Vinyl Decals for Laptops, Water Bottles, Gifts, and Party Favors",
       "Stand up Bass or Cello, Bluegrass, Musical Bear Stickers: Whimsical Decor for Music Lovers, Gifts for Nature Enthusiasts, Laptop Decals",
       "Phish Donut Trout vinyl Stickers, Phish Concert Design, Vinyl Decal, Laptop Sticker, Water Bottle Decal, Music Festival",
@@ -5168,7 +5168,7 @@
       ],
       [
         "2026-07-16",
-        2,
+        0,
         46.4,
         15.58,
         1
@@ -5301,7 +5301,7 @@
       ],
       [
         "2026-08-06",
-        2,
+        0,
         39.99,
         9.78,
         1
@@ -5329,7 +5329,7 @@
       ],
       [
         "2026-08-11",
-        2,
+        0,
         39.99,
         9.78,
         1
@@ -5350,7 +5350,7 @@
       ],
       [
         "2026-08-15",
-        0,
+        1,
         26.22,
         10.88,
         1
@@ -5462,7 +5462,7 @@
       ],
       [
         "2026-08-30",
-        2,
+        0,
         39.99,
         14.77,
         1
@@ -5518,7 +5518,7 @@
       ],
       [
         "2026-09-14",
-        2,
+        0,
         39.99,
         9.78,
         1
@@ -5581,21 +5581,21 @@
       ],
       [
         "2026-10-09",
-        2,
+        0,
         39.99,
         14.77,
         1
       ],
       [
         "2026-10-13",
-        0,
+        1,
         28.72,
         11.9,
         1
       ],
       [
         "2026-10-15",
-        2,
+        0,
         39.99,
         9.78,
         1
@@ -5735,7 +5735,7 @@
       ],
       [
         "2026-11-24",
-        2,
+        0,
         39.99,
         9.78,
         1
@@ -5749,7 +5749,7 @@
       ],
       [
         "2026-11-26",
-        0,
+        1,
         28.72,
         11.9,
         1
@@ -5763,7 +5763,7 @@
       ],
       [
         "2026-11-29",
-        2,
+        0,
         39.99,
         9.78,
         1
@@ -5798,7 +5798,7 @@
       ],
       [
         "2026-12-03",
-        2,
+        0,
         39.99,
         9.78,
         1
@@ -5812,16 +5812,16 @@
       ],
       [
         "2026-12-04",
-        1,
-        26.22,
-        5.93,
+        0,
+        39.99,
+        9.78,
         1
       ],
       [
         "2026-12-04",
         2,
-        39.99,
-        9.78,
+        26.22,
+        5.93,
         1
       ],
       [
@@ -5841,12 +5841,26 @@
       [
         "2026-12-05",
         0,
+        39.99,
+        9.78,
+        1
+      ],
+      [
+        "2026-12-05",
+        1,
         28.72,
         7.91,
         1
       ]
     ],
     "orders": [
+      {
+        "date": "2026-12-05",
+        "products": "Sunwashed Phish Fish embroidered Rope Cap | Golf Hat | Fish Lover&#39;s Hat | Fishing hat | Trout / Redfish Hat",
+        "units": 1,
+        "status": "paid",
+        "amount": 44.88
+      },
       {
         "date": "2026-12-05",
         "products": "BMFS Train Graphic T-Shirt, Billy Strings Inspired Design, Unisex Tee, Casual Wear, Gift for Train Lovers, Everyday Comfort,",
@@ -5858,7 +5872,7 @@
         "date": "2026-12-04",
         "products": "Deadhead Bigfoot Kiss-Cut Stickers | Grateful Dead Inspired Vinyl Decals for Laptops, Water Bottles, Gifts, and Party Favors",
         "units": 1,
-        "status": "paid",
+        "status": "shipped",
         "amount": 10.56
       },
       {
@@ -8273,6 +8287,17 @@
   },
   "tax": {
     "orders": [
+      {
+        "date": "2026-12-05",
+        "state": "NY",
+        "country": "US",
+        "items": 39.99,
+        "discount": 0,
+        "shipping": 4.89,
+        "tax": 0,
+        "total": 44.88,
+        "refunds": 0
+      },
       {
         "date": "2026-12-05",
         "state": "AZ",
