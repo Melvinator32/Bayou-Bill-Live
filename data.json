@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T20:33:35",
+  "generated_at": "2026-12-07T08:16:25",
   "currency": "USD",
   "window": {
-    "start": "2026-11-09",
-    "end": "2026-12-06",
+    "start": "2026-11-10",
+    "end": "2026-12-07",
     "days": 28
   },
   "kpis": {
@@ -20,7 +20,7 @@
       "prior": 14.41
     },
     "product_cost": {
-      "value": 538.91,
+      "value": 533.96,
       "prior": 90.86
     },
     "fees": {
@@ -28,19 +28,15 @@
       "prior": 21.83
     },
     "profit": {
-      "value": 254.0,
+      "value": 258.95,
       "prior": 60.23
     },
     "margin": {
-      "value": 28.5,
+      "value": 29.0,
       "prior": 34.8
     }
   },
   "daily_revenue": [
-    {
-      "date": "2026-11-09",
-      "revenue": 0
-    },
     {
       "date": "2026-11-10",
       "revenue": 172.53
@@ -148,6 +144,10 @@
     {
       "date": "2026-12-06",
       "revenue": 39.99
+    },
+    {
+      "date": "2026-12-07",
+      "revenue": 0
     }
   ],
   "monthly": [
@@ -209,7 +209,7 @@
     {
       "month": "2026-12",
       "revenue": 355.53,
-      "profit": 115.97
+      "profit": 120.92
     }
   ],
   "top_products": [
@@ -228,7 +228,7 @@
     {
       "name": "BMFS Tie-Dye Tee",
       "revenue": 104.11,
-      "profit": 34.32,
+      "profit": 39.27,
       "units": 3
     },
     {
@@ -3153,7 +3153,7 @@
       {
         "date": "2026-12-05",
         "revenue": 105.46,
-        "cost": 64.26,
+        "cost": 59.31,
         "fees": 11.37,
         "orders": 3,
         "units": 3,
@@ -5861,7 +5861,7 @@
         "2026-12-05",
         1,
         36.75,
-        8.9,
+        13.85,
         1
       ],
       [
