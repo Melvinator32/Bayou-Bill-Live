@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:02:25",
+  "generated_at": "2026-12-08T18:30:16",
   "currency": "USD",
   "window": {
     "start": "2026-11-11",
@@ -20,7 +20,7 @@
       "prior": 22.62
     },
     "product_cost": {
-      "value": 442.36,
+      "value": 434.38,
       "prior": 201.02
     },
     "fees": {
@@ -28,11 +28,11 @@
       "prior": 36.39
     },
     "profit": {
-      "value": 228.38,
+      "value": 236.36,
       "prior": 79.32
     },
     "margin": {
-      "value": 30.2,
+      "value": 31.3,
       "prior": 25.0
     }
   },
@@ -204,12 +204,12 @@
     {
       "month": "2026-11",
       "revenue": 559.23,
-      "profit": 145.37
+      "profit": 149.36
     },
     {
       "month": "2026-12",
       "revenue": 392.57,
-      "profit": 125.59
+      "profit": 129.58
     }
   ],
   "top_products": [
@@ -228,7 +228,7 @@
     {
       "name": "BMFS Train Graphic T-Shirt, Billy Strings Inspired Design, Unisex Tee, Casual Wear, Gift for Train Lovers, Everyday Comfort,",
       "revenue": 86.16,
-      "profit": 27.72,
+      "profit": 35.7,
       "units": 3
     },
     {
@@ -251,8 +251,8 @@
     }
   ],
   "fulfillment": {
-    "shipped": 16,
-    "paid": 14,
+    "shipped": 18,
+    "paid": 12,
     "unpaid": 0
   },
   "recent_orders": [
@@ -323,7 +323,7 @@
       "date": "2026-12-04",
       "products": "Stand up Bass or Cello, Bluegrass, Musical Bear Stickers: Whimsical Decor for Music Lovers, Gifts for Nature Enthusiasts, Laptop Decals",
       "units": 1,
-      "status": "paid",
+      "status": "shipped",
       "amount": 9.52
     }
   ],
@@ -3057,7 +3057,7 @@
       {
         "date": "2026-11-26",
         "revenue": 28.72,
-        "cost": 17.88,
+        "cost": 13.89,
         "fees": 3.18,
         "orders": 1,
         "units": 1,
@@ -3110,8 +3110,8 @@
         "orders": 1,
         "units": 1,
         "unmapped_units": 0,
-        "shipped": 0,
-        "paid": 1,
+        "shipped": 1,
+        "paid": 0,
         "unpaid": 0
       },
       {
@@ -3146,8 +3146,8 @@
         "orders": 4,
         "units": 4,
         "unmapped_units": 0,
-        "shipped": 1,
-        "paid": 3,
+        "shipped": 2,
+        "paid": 2,
         "unpaid": 0
       },
       {
@@ -3177,7 +3177,7 @@
       {
         "date": "2026-12-07",
         "revenue": 37.04,
-        "cost": 28.46,
+        "cost": 24.47,
         "fees": 4.42,
         "orders": 2,
         "units": 2,
@@ -5776,7 +5776,7 @@
         "2026-11-26",
         1,
         28.72,
-        7.91,
+        11.9,
         1
       ],
       [
@@ -5902,7 +5902,7 @@
         "2026-12-07",
         1,
         28.72,
-        7.91,
+        11.9,
         1
       ]
     ],
@@ -5974,7 +5974,7 @@
         "date": "2026-12-04",
         "products": "Stand up Bass or Cello, Bluegrass, Musical Bear Stickers: Whimsical Decor for Music Lovers, Gifts for Nature Enthusiasts, Laptop Decals",
         "units": 1,
-        "status": "paid",
+        "status": "shipped",
         "amount": 9.52
       },
       {
@@ -6016,7 +6016,7 @@
         "date": "2026-12-01",
         "products": "Best Clockmaker on Mars Shirt Comfort Colors",
         "units": 1,
-        "status": "paid",
+        "status": "shipped",
         "amount": 46.08
       },
       {
