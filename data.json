@@ -1,46 +1,42 @@
 {
-  "generated_at": "2026-12-09T11:25:56",
+  "generated_at": "2026-12-10T03:05:03",
   "currency": "USD",
   "window": {
-    "start": "2026-11-12",
-    "end": "2026-12-09",
+    "start": "2026-11-13",
+    "end": "2026-12-10",
     "days": 28
   },
   "kpis": {
     "revenue": {
-      "value": 882.61,
-      "prior": 316.73
+      "value": 915.89,
+      "prior": 276.74
     },
     "orders": {
-      "value": 32,
-      "prior": 14
+      "value": 35,
+      "prior": 13
     },
     "avg_order_value": {
-      "value": 27.58,
-      "prior": 22.62
+      "value": 26.17,
+      "prior": 21.29
     },
     "product_cost": {
-      "value": 531.81,
-      "prior": 201.02
+      "value": 559.04,
+      "prior": 174.81
     },
     "fees": {
-      "value": 98.25,
-      "prior": 36.39
+      "value": 102.76,
+      "prior": 32.14
     },
     "profit": {
-      "value": 252.55,
-      "prior": 79.32
+      "value": 254.09,
+      "prior": 69.79
     },
     "margin": {
-      "value": 28.6,
-      "prior": 25.0
+      "value": 27.7,
+      "prior": 25.2
     }
   },
   "daily_revenue": [
-    {
-      "date": "2026-11-12",
-      "revenue": 0
-    },
     {
       "date": "2026-11-13",
       "revenue": 9.5
@@ -147,7 +143,11 @@
     },
     {
       "date": "2026-12-09",
-      "revenue": 66.56
+      "revenue": 91.52
+    },
+    {
+      "date": "2026-12-10",
+      "revenue": 8.32
     }
   ],
   "monthly": [
@@ -208,8 +208,8 @@
     },
     {
       "month": "2026-12",
-      "revenue": 519.11,
-      "profit": 146.26
+      "revenue": 552.39,
+      "profit": 148.55
     }
   ],
   "top_products": [
@@ -222,8 +222,14 @@
     {
       "name": "Phish Fish Sun Hoodie | Phishing Hoodie | Fishman Donut | Phish Donut | Fishing Hoodie UPF  50+ Protection",
       "revenue": 119.96,
-      "profit": 31.29,
+      "profit": 41.68,
       "units": 2
+    },
+    {
+      "name": "Fridge Cig Coozie / Can Cooler",
+      "revenue": 108.16,
+      "profit": -3.06,
+      "units": 13
     },
     {
       "name": "BMFS Tie-Dye Tee",
@@ -238,12 +244,6 @@
       "units": 3
     },
     {
-      "name": "Fridge Cig Coozie / Can Cooler",
-      "revenue": 74.88,
-      "profit": 5.05,
-      "units": 9
-    },
-    {
       "name": "Donut Pattern Pickleball Paddle | Phish Paddle Set with Balls",
       "revenue": 64.99,
       "profit": 12.64,
@@ -251,11 +251,32 @@
     }
   ],
   "fulfillment": {
-    "shipped": 18,
-    "paid": 14,
+    "shipped": 20,
+    "paid": 15,
     "unpaid": 0
   },
   "recent_orders": [
+    {
+      "date": "2026-12-10",
+      "products": "Fridge Cig Coozie / Can Cooler",
+      "units": 1,
+      "status": "paid",
+      "amount": 15.14
+    },
+    {
+      "date": "2026-12-09",
+      "products": "Fridge Cig Coozie / Can Cooler",
+      "units": 2,
+      "status": "paid",
+      "amount": 24.12
+    },
+    {
+      "date": "2026-12-09",
+      "products": "Fridge Cig Coozie / Can Cooler",
+      "units": 1,
+      "status": "paid",
+      "amount": 15.53
+    },
     {
       "date": "2026-12-09",
       "products": "Fridge Cig Coozie / Can Cooler",
@@ -304,27 +325,6 @@
       "units": 1,
       "status": "paid",
       "amount": 31.55
-    },
-    {
-      "date": "2026-12-05",
-      "products": "BMFS Tie-Dye Tee",
-      "units": 1,
-      "status": "paid",
-      "amount": 41.7
-    },
-    {
-      "date": "2026-12-04",
-      "products": "Deadhead Bigfoot Kiss-Cut Stickers | Grateful Dead Inspired Vinyl Decals for Laptops, Water Bottles, Gifts, and Party Favors",
-      "units": 1,
-      "status": "shipped",
-      "amount": 10.56
-    },
-    {
-      "date": "2026-12-04",
-      "products": "BMFS Frog Fiddler on Mushroom T-shirt | BMFS Violin Playing Frog Shirt",
-      "units": 1,
-      "status": "paid",
-      "amount": 33.27
     }
   ],
   "unmapped_units": 0,
@@ -3122,8 +3122,8 @@
         "orders": 2,
         "units": 2,
         "unmapped_units": 0,
-        "shipped": 1,
-        "paid": 1,
+        "shipped": 2,
+        "paid": 0,
         "unpaid": 0
       },
       {
@@ -3146,8 +3146,8 @@
         "orders": 4,
         "units": 4,
         "unmapped_units": 0,
-        "shipped": 2,
-        "paid": 2,
+        "shipped": 3,
+        "paid": 1,
         "unpaid": 0
       },
       {
@@ -3177,7 +3177,7 @@
       {
         "date": "2026-12-07",
         "revenue": 37.04,
-        "cost": 20.81,
+        "cost": 21.58,
         "fees": 4.42,
         "orders": 2,
         "units": 2,
@@ -3189,7 +3189,7 @@
       {
         "date": "2026-12-08",
         "revenue": 59.98,
-        "cost": 45.69,
+        "cost": 35.3,
         "fees": 6.15,
         "orders": 1,
         "units": 1,
@@ -3200,11 +3200,23 @@
       },
       {
         "date": "2026-12-09",
-        "revenue": 66.56,
-        "cost": 55.4,
-        "fees": 6.77,
+        "revenue": 91.52,
+        "cost": 84.56,
+        "fees": 10.04,
+        "orders": 3,
+        "units": 11,
+        "unmapped_units": 0,
+        "shipped": 0,
+        "paid": 3,
+        "unpaid": 0
+      },
+      {
+        "date": "2026-12-10",
+        "revenue": 8.32,
+        "cost": 7.69,
+        "fees": 1.24,
         "orders": 1,
-        "units": 8,
+        "units": 1,
         "unmapped_units": 0,
         "shipped": 0,
         "paid": 1,
@@ -5919,7 +5931,7 @@
         "2026-12-07",
         0,
         8.32,
-        0.41,
+        -0.36,
         1
       ],
       [
@@ -5933,18 +5945,46 @@
         "2026-12-08",
         1,
         59.98,
-        8.39,
+        18.78,
         1
       ],
       [
         "2026-12-09",
         0,
-        66.56,
-        4.64,
-        8
+        91.52,
+        -2.34,
+        11
+      ],
+      [
+        "2026-12-10",
+        0,
+        8.32,
+        -0.36,
+        1
       ]
     ],
     "orders": [
+      {
+        "date": "2026-12-10",
+        "products": "Fridge Cig Coozie / Can Cooler",
+        "units": 1,
+        "status": "paid",
+        "amount": 15.14
+      },
+      {
+        "date": "2026-12-09",
+        "products": "Fridge Cig Coozie / Can Cooler",
+        "units": 2,
+        "status": "paid",
+        "amount": 24.12
+      },
+      {
+        "date": "2026-12-09",
+        "products": "Fridge Cig Coozie / Can Cooler",
+        "units": 1,
+        "status": "paid",
+        "amount": 15.53
+      },
       {
         "date": "2026-12-09",
         "products": "Fridge Cig Coozie / Can Cooler",
@@ -6012,7 +6052,7 @@
         "date": "2026-12-04",
         "products": "BMFS Frog Fiddler on Mushroom T-shirt | BMFS Violin Playing Frog Shirt",
         "units": 1,
-        "status": "paid",
+        "status": "shipped",
         "amount": 33.27
       },
       {
@@ -6061,7 +6101,7 @@
         "date": "2026-12-02",
         "products": "BMFS Tie-Dye Tee",
         "units": 1,
-        "status": "paid",
+        "status": "shipped",
         "amount": 41.24
       },
       {
@@ -8420,6 +8460,39 @@
   },
   "tax": {
     "orders": [
+      {
+        "date": "2026-12-10",
+        "state": "NY",
+        "country": "US",
+        "items": 8.32,
+        "discount": 0,
+        "shipping": 5.59,
+        "tax": 1.23,
+        "total": 15.14,
+        "refunds": 0
+      },
+      {
+        "date": "2026-12-09",
+        "state": "VA",
+        "country": "US",
+        "items": 16.64,
+        "discount": 0,
+        "shipping": 6.48,
+        "tax": 1.0,
+        "total": 24.12,
+        "refunds": 0
+      },
+      {
+        "date": "2026-12-09",
+        "state": "CO",
+        "country": "US",
+        "items": 8.32,
+        "discount": 0,
+        "shipping": 5.59,
+        "tax": 1.31,
+        "total": 15.53,
+        "refunds": 0
+      },
       {
         "date": "2026-12-09",
         "state": "RI",
