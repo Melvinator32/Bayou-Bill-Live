@@ -1,46 +1,42 @@
 {
-  "generated_at": "2026-12-10T22:47:46",
+  "generated_at": "2026-12-11T15:09:20",
   "currency": "USD",
   "window": {
-    "start": "2026-11-13",
-    "end": "2026-12-10",
+    "start": "2026-11-14",
+    "end": "2026-12-11",
     "days": 28
   },
   "kpis": {
     "revenue": {
-      "value": 961.95,
-      "prior": 276.74
+      "value": 960.77,
+      "prior": 242.44
     },
     "orders": {
-      "value": 38,
+      "value": 37,
       "prior": 13
     },
     "avg_order_value": {
-      "value": 25.31,
-      "prior": 21.29
+      "value": 25.97,
+      "prior": 18.65
     },
     "product_cost": {
-      "value": 612.82,
-      "prior": 179.4
+      "value": 611.06,
+      "prior": 171.25
     },
     "fees": {
-      "value": 108.49,
-      "prior": 32.14
+      "value": 107.92,
+      "prior": 28.88
     },
     "profit": {
-      "value": 240.64,
-      "prior": 65.2
+      "value": 241.79,
+      "prior": 42.31
     },
     "margin": {
-      "value": 25.0,
-      "prior": 23.6
+      "value": 25.2,
+      "prior": 17.5
     }
   },
   "daily_revenue": [
-    {
-      "date": "2026-11-13",
-      "revenue": 9.5
-    },
     {
       "date": "2026-11-14",
       "revenue": 9.5
@@ -148,6 +144,10 @@
     {
       "date": "2026-12-10",
       "revenue": 54.38
+    },
+    {
+      "date": "2026-12-11",
+      "revenue": 8.32
     }
   ],
   "monthly": [
@@ -208,8 +208,8 @@
     },
     {
       "month": "2026-12",
-      "revenue": 598.45,
-      "profit": 145.04
+      "revenue": 606.77,
+      "profit": 141.79
     }
   ],
   "top_products": [
@@ -220,16 +220,16 @@
       "units": 6
     },
     {
+      "name": "Fridge Cig Coozie / Can Cooler",
+      "revenue": 124.8,
+      "profit": -9.56,
+      "units": 15
+    },
+    {
       "name": "Phish Fish Sun Hoodie | Phishing Hoodie | Fishman Donut | Phish Donut | Fishing Hoodie UPF  50+ Protection",
       "revenue": 119.96,
       "profit": 41.68,
       "units": 2
-    },
-    {
-      "name": "Fridge Cig Coozie / Can Cooler",
-      "revenue": 116.48,
-      "profit": -6.31,
-      "units": 14
     },
     {
       "name": "BMFS Tie-Dye Tee",
@@ -251,11 +251,18 @@
     }
   ],
   "fulfillment": {
-    "shipped": 23,
+    "shipped": 22,
     "paid": 15,
     "unpaid": 0
   },
   "recent_orders": [
+    {
+      "date": "2026-12-11",
+      "products": "Fridge Cig Coozie / Can Cooler",
+      "units": 1,
+      "status": "paid",
+      "amount": 14.43
+    },
     {
       "date": "2026-12-10",
       "products": "Phish Donut Trout vinyl Stickers, Phish Concert Design, Vinyl Decal, Laptop Sticker, Water Bottle Decal, Music Festival",
@@ -302,7 +309,7 @@
       "date": "2026-12-09",
       "products": "Fridge Cig Coozie / Can Cooler",
       "units": 8,
-      "status": "paid",
+      "status": "shipped",
       "amount": 83.87
     },
     {
@@ -318,13 +325,6 @@
       "units": 1,
       "status": "shipped",
       "amount": 14.41
-    },
-    {
-      "date": "2026-12-07",
-      "products": "BMFS Train Graphic T-Shirt, Billy Strings Inspired Design, Unisex Tee, Casual Wear, Gift for Train Lovers, Everyday Comfort,",
-      "units": 1,
-      "status": "paid",
-      "amount": 30.44
     }
   ],
   "unmapped_units": 0,
@@ -3177,7 +3177,7 @@
       {
         "date": "2026-12-07",
         "revenue": 37.04,
-        "cost": 21.78,
+        "cost": 21.96,
         "fees": 4.42,
         "orders": 2,
         "units": 2,
@@ -3201,19 +3201,19 @@
       {
         "date": "2026-12-09",
         "revenue": 91.52,
-        "cost": 86.84,
+        "cost": 88.81,
         "fees": 10.04,
         "orders": 3,
         "units": 11,
         "unmapped_units": 0,
-        "shipped": 0,
-        "paid": 3,
+        "shipped": 1,
+        "paid": 2,
         "unpaid": 0
       },
       {
         "date": "2026-12-10",
         "revenue": 54.38,
-        "cost": 45.22,
+        "cost": 45.58,
         "fees": 6.97,
         "orders": 4,
         "units": 4,
@@ -3221,12 +3221,24 @@
         "shipped": 0,
         "paid": 4,
         "unpaid": 0
+      },
+      {
+        "date": "2026-12-11",
+        "revenue": 8.32,
+        "cost": 8.07,
+        "fees": 1.24,
+        "orders": 1,
+        "units": 1,
+        "unmapped_units": 0,
+        "shipped": 0,
+        "paid": 1,
+        "unpaid": 0
       }
     ],
     "products": [
+      "Fridge Cig Coozie / Can Cooler",
       "Phish Donut Trout - Fish Embroidery Cap | Corduroy Dad Hat",
       "Phish Donut Trout vinyl Stickers, Phish Concert Design, Vinyl Decal, Laptop Sticker, Water Bottle Decal, Music Festival",
-      "Fridge Cig Coozie / Can Cooler",
       "Phish Fish Sun Hoodie | Phishing Hoodie | Fishman Donut | Phish Donut | Fishing Hoodie UPF  50+ Protection",
       "BMFS Train Graphic T-Shirt, Billy Strings Inspired Design, Unisex Tee, Casual Wear, Gift for Train Lovers, Everyday Comfort,",
       "Sunwashed Phish Fish embroidered Rope Cap | Golf Hat | Fish Lover&#39;s Hat | Fishing hat | Trout / Redfish Hat",
@@ -3815,7 +3827,7 @@
       ],
       [
         "2025-11-16",
-        1,
+        2,
         34.76,
         18.42,
         6
@@ -3969,7 +3981,7 @@
       ],
       [
         "2025-12-05",
-        1,
+        2,
         4.75,
         -2.07,
         1
@@ -4109,7 +4121,7 @@
       ],
       [
         "2025-12-15",
-        1,
+        2,
         4.75,
         -2.07,
         1
@@ -4319,7 +4331,7 @@
       ],
       [
         "2026-01-19",
-        1,
+        2,
         5.58,
         2.85,
         1
@@ -4382,7 +4394,7 @@
       ],
       [
         "2026-02-05",
-        1,
+        2,
         4.75,
         -2.07,
         1
@@ -4424,7 +4436,7 @@
       ],
       [
         "2026-02-23",
-        1,
+        2,
         4.75,
         -2.07,
         1
@@ -4543,7 +4555,7 @@
       ],
       [
         "2026-03-12",
-        1,
+        2,
         9.5,
         -3.94,
         2
@@ -4662,7 +4674,7 @@
       ],
       [
         "2026-04-12",
-        0,
+        1,
         29.15,
         2.92,
         1
@@ -4704,7 +4716,7 @@
       ],
       [
         "2026-04-13",
-        0,
+        1,
         29.15,
         2.92,
         1
@@ -4718,7 +4730,7 @@
       ],
       [
         "2026-04-15",
-        1,
+        2,
         6.22,
         3.11,
         1
@@ -4907,7 +4919,7 @@
       ],
       [
         "2026-05-30",
-        1,
+        2,
         4.75,
         -2.07,
         1
@@ -4949,7 +4961,7 @@
       ],
       [
         "2026-06-08",
-        0,
+        1,
         29.15,
         2.92,
         1
@@ -4970,7 +4982,7 @@
       ],
       [
         "2026-06-09",
-        1,
+        2,
         4.75,
         -2.07,
         1
@@ -5005,7 +5017,7 @@
       ],
       [
         "2026-06-13",
-        1,
+        2,
         5.58,
         2.85,
         1
@@ -5026,7 +5038,7 @@
       ],
       [
         "2026-06-17",
-        1,
+        2,
         14.25,
         -6.01,
         3
@@ -5047,7 +5059,7 @@
       ],
       [
         "2026-06-22",
-        1,
+        2,
         4.75,
         -2.07,
         1
@@ -5061,14 +5073,14 @@
       ],
       [
         "2026-06-25",
-        1,
+        2,
         5.58,
         2.85,
         1
       ],
       [
         "2026-06-26",
-        1,
+        2,
         11.8,
         5.96,
         2
@@ -5089,7 +5101,7 @@
       ],
       [
         "2026-06-28",
-        1,
+        2,
         5.58,
         2.85,
         1
@@ -5110,7 +5122,7 @@
       ],
       [
         "2026-06-29",
-        1,
+        2,
         5.58,
         2.85,
         1
@@ -5131,14 +5143,14 @@
       ],
       [
         "2026-06-30",
-        1,
+        2,
         14.25,
         -5.81,
         3
       ],
       [
         "2026-07-01",
-        0,
+        1,
         29.15,
         2.92,
         1
@@ -5173,21 +5185,21 @@
       ],
       [
         "2026-07-06",
-        0,
+        1,
         29.15,
         2.92,
         1
       ],
       [
         "2026-07-06",
-        1,
+        2,
         11.16,
         5.9,
         2
       ],
       [
         "2026-07-08",
-        1,
+        2,
         4.75,
         -2.07,
         1
@@ -5208,7 +5220,7 @@
       ],
       [
         "2026-07-10",
-        0,
+        1,
         29.15,
         2.92,
         1
@@ -5236,7 +5248,7 @@
       ],
       [
         "2026-07-18",
-        1,
+        2,
         4.75,
         -2.07,
         1
@@ -5264,7 +5276,7 @@
       ],
       [
         "2026-07-23",
-        0,
+        1,
         29.15,
         2.92,
         1
@@ -5355,7 +5367,7 @@
       ],
       [
         "2026-08-05",
-        1,
+        2,
         20.66,
         1.96,
         4
@@ -5418,14 +5430,14 @@
       ],
       [
         "2026-08-16",
-        1,
+        2,
         4.75,
         -2.07,
         1
       ],
       [
         "2026-08-17",
-        1,
+        2,
         5.58,
         2.85,
         1
@@ -5446,7 +5458,7 @@
       ],
       [
         "2026-08-18",
-        1,
+        2,
         19.0,
         -7.68,
         4
@@ -5467,7 +5479,7 @@
       ],
       [
         "2026-08-22",
-        1,
+        2,
         5.58,
         2.85,
         1
@@ -5481,7 +5493,7 @@
       ],
       [
         "2026-08-26",
-        1,
+        2,
         4.75,
         -2.07,
         1
@@ -5544,14 +5556,14 @@
       ],
       [
         "2026-09-05",
-        1,
+        2,
         4.75,
         -2.07,
         1
       ],
       [
         "2026-09-07",
-        0,
+        1,
         29.15,
         2.92,
         1
@@ -5586,14 +5598,14 @@
       ],
       [
         "2026-09-18",
-        0,
+        1,
         29.15,
         2.92,
         1
       ],
       [
         "2026-09-27",
-        0,
+        1,
         32.99,
         6.4,
         1
@@ -5628,7 +5640,7 @@
       ],
       [
         "2026-10-08",
-        1,
+        2,
         6.22,
         3.11,
         1
@@ -5684,7 +5696,7 @@
       ],
       [
         "2026-10-20",
-        1,
+        2,
         5.58,
         2.85,
         1
@@ -5705,14 +5717,14 @@
       ],
       [
         "2026-10-24",
-        1,
+        2,
         4.75,
         -2.07,
         1
       ],
       [
         "2026-10-29",
-        1,
+        2,
         5.58,
         2.85,
         1
@@ -5747,7 +5759,7 @@
       ],
       [
         "2026-11-13",
-        1,
+        2,
         9.5,
         -4.14,
         2
@@ -5859,7 +5871,7 @@
       ],
       [
         "2026-12-03",
-        1,
+        2,
         17.19,
         4.35,
         3
@@ -5929,9 +5941,9 @@
       ],
       [
         "2026-12-07",
-        2,
+        0,
         8.32,
-        -0.56,
+        -0.74,
         1
       ],
       [
@@ -5950,34 +5962,48 @@
       ],
       [
         "2026-12-09",
-        2,
+        0,
         91.52,
-        -4.61,
+        -6.58,
         11
       ],
       [
         "2026-12-10",
         0,
+        16.64,
+        -1.49,
+        2
+      ],
+      [
+        "2026-12-10",
+        1,
         32.99,
         6.4,
         1
       ],
       [
         "2026-12-10",
-        1,
+        2,
         4.75,
         -2.07,
         1
       ],
       [
-        "2026-12-10",
-        2,
-        16.64,
-        -1.13,
-        2
+        "2026-12-11",
+        0,
+        8.32,
+        -0.74,
+        1
       ]
     ],
     "orders": [
+      {
+        "date": "2026-12-11",
+        "products": "Fridge Cig Coozie / Can Cooler",
+        "units": 1,
+        "status": "paid",
+        "amount": 14.43
+      },
       {
         "date": "2026-12-10",
         "products": "Phish Donut Trout vinyl Stickers, Phish Concert Design, Vinyl Decal, Laptop Sticker, Water Bottle Decal, Music Festival",
@@ -6024,7 +6050,7 @@
         "date": "2026-12-09",
         "products": "Fridge Cig Coozie / Can Cooler",
         "units": 8,
-        "status": "paid",
+        "status": "shipped",
         "amount": 83.87
       },
       {
@@ -8495,6 +8521,17 @@
   },
   "tax": {
     "orders": [
+      {
+        "date": "2026-12-11",
+        "state": "MA",
+        "country": "US",
+        "items": 8.32,
+        "discount": 0,
+        "shipping": 5.59,
+        "tax": 0.52,
+        "total": 14.43,
+        "refunds": 0
+      },
       {
         "date": "2026-12-10",
         "state": "OR",
