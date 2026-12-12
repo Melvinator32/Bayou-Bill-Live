@@ -1,46 +1,42 @@
 {
-  "generated_at": "2026-12-11T15:09:20",
+  "generated_at": "2026-12-12T09:37:32",
   "currency": "USD",
   "window": {
-    "start": "2026-11-14",
-    "end": "2026-12-11",
+    "start": "2026-11-15",
+    "end": "2026-12-12",
     "days": 28
   },
   "kpis": {
     "revenue": {
-      "value": 960.77,
-      "prior": 242.44
+      "value": 956.85,
+      "prior": 251.94
     },
     "orders": {
       "value": 37,
-      "prior": 13
+      "prior": 14
     },
     "avg_order_value": {
-      "value": 25.97,
-      "prior": 18.65
+      "value": 25.86,
+      "prior": 18.0
     },
     "product_cost": {
-      "value": 611.06,
-      "prior": 171.25
+      "value": 600.62,
+      "prior": 169.82
     },
     "fees": {
-      "value": 107.92,
-      "prior": 28.88
+      "value": 107.55,
+      "prior": 30.23
     },
     "profit": {
-      "value": 241.79,
-      "prior": 42.31
+      "value": 248.68,
+      "prior": 51.89
     },
     "margin": {
-      "value": 25.2,
-      "prior": 17.5
+      "value": 26.0,
+      "prior": 20.6
     }
   },
   "daily_revenue": [
-    {
-      "date": "2026-11-14",
-      "revenue": 9.5
-    },
     {
       "date": "2026-11-15",
       "revenue": 0
@@ -147,69 +143,73 @@
     },
     {
       "date": "2026-12-11",
-      "revenue": 8.32
+      "revenue": 13.9
+    },
+    {
+      "date": "2026-12-12",
+      "revenue": 0
     }
   ],
   "monthly": [
     {
       "month": "2026-01",
       "revenue": 151.36,
-      "profit": 68.77
+      "profit": 64.18
     },
     {
       "month": "2026-02",
       "revenue": 188.93,
-      "profit": 40.99
+      "profit": 50.17
     },
     {
       "month": "2026-03",
       "revenue": 332.64,
-      "profit": 134.74
+      "profit": 143.92
     },
     {
       "month": "2026-04",
       "revenue": 296.58,
-      "profit": 99.34
+      "profit": 108.72
     },
     {
       "month": "2026-05",
       "revenue": 268.89,
-      "profit": 111.28
+      "profit": 115.87
     },
     {
       "month": "2026-06",
       "revenue": 255.28,
-      "profit": 78.66
+      "profit": 97.12
     },
     {
       "month": "2026-07",
       "revenue": 355.04,
-      "profit": 95.5
+      "profit": 114.26
     },
     {
       "month": "2026-08",
       "revenue": 323.27,
-      "profit": 95.48
+      "profit": 113.84
     },
     {
       "month": "2026-09",
       "revenue": 171.01,
-      "profit": 34.46
+      "profit": 53.12
     },
     {
       "month": "2026-10",
       "revenue": 240.75,
-      "profit": 84.99
+      "profit": 80.4
     },
     {
       "month": "2026-11",
       "revenue": 559.23,
-      "profit": 140.18
+      "profit": 149.36
     },
     {
       "month": "2026-12",
-      "revenue": 606.77,
-      "profit": 141.79
+      "revenue": 612.35,
+      "profit": 153.92
     }
   ],
   "top_products": [
@@ -251,8 +251,8 @@
     }
   ],
   "fulfillment": {
-    "shipped": 22,
-    "paid": 15,
+    "shipped": 24,
+    "paid": 13,
     "unpaid": 0
   },
   "recent_orders": [
@@ -262,6 +262,13 @@
       "units": 1,
       "status": "paid",
       "amount": 14.43
+    },
+    {
+      "date": "2026-12-11",
+      "products": "Phish Donut Trout vinyl Stickers, Phish Concert Design, Vinyl Decal, Laptop Sticker, Water Bottle Decal, Music Festival",
+      "units": 1,
+      "status": "paid",
+      "amount": 10.96
     },
     {
       "date": "2026-12-10",
@@ -274,7 +281,7 @@
       "date": "2026-12-10",
       "products": "Fridge Cig Coozie / Can Cooler",
       "units": 1,
-      "status": "paid",
+      "status": "shipped",
       "amount": 15.14
     },
     {
@@ -295,14 +302,14 @@
       "date": "2026-12-09",
       "products": "Fridge Cig Coozie / Can Cooler",
       "units": 2,
-      "status": "paid",
+      "status": "shipped",
       "amount": 24.12
     },
     {
       "date": "2026-12-09",
       "products": "Fridge Cig Coozie / Can Cooler",
       "units": 1,
-      "status": "paid",
+      "status": "shipped",
       "amount": 15.53
     },
     {
@@ -318,13 +325,6 @@
       "units": 1,
       "status": "paid",
       "amount": 57.97
-    },
-    {
-      "date": "2026-12-07",
-      "products": "Fridge Cig Coozie / Can Cooler",
-      "units": 1,
-      "status": "shipped",
-      "amount": 14.41
     }
   ],
   "unmapped_units": 0,
@@ -897,7 +897,7 @@
       {
         "date": "2025-11-16",
         "revenue": 34.76,
-        "cost": 12.64,
+        "cost": 31.0,
         "fees": 3.95,
         "orders": 1,
         "units": 6,
@@ -1017,7 +1017,7 @@
       {
         "date": "2025-12-05",
         "revenue": 91.9,
-        "cost": 64.31,
+        "cost": 59.72,
         "fees": 10.93,
         "orders": 4,
         "units": 8,
@@ -1113,7 +1113,7 @@
       {
         "date": "2025-12-15",
         "revenue": 40.97,
-        "cost": 18.07,
+        "cost": 13.48,
         "fees": 6.74,
         "orders": 5,
         "units": 8,
@@ -1329,7 +1329,7 @@
       {
         "date": "2026-01-19",
         "revenue": 5.58,
-        "cost": 2.0,
+        "cost": 6.59,
         "fees": 0.98,
         "orders": 1,
         "units": 1,
@@ -1425,7 +1425,7 @@
       {
         "date": "2026-02-05",
         "revenue": 4.75,
-        "cost": 6.17,
+        "cost": 1.58,
         "fees": 0.9,
         "orders": 1,
         "units": 1,
@@ -1497,7 +1497,7 @@
       {
         "date": "2026-02-23",
         "revenue": 9.5,
-        "cost": 7.75,
+        "cost": 3.16,
         "fees": 1.8,
         "orders": 2,
         "units": 2,
@@ -1617,7 +1617,7 @@
       {
         "date": "2026-03-12",
         "revenue": 9.5,
-        "cost": 12.34,
+        "cost": 3.16,
         "fees": 1.35,
         "orders": 1,
         "units": 2,
@@ -1749,7 +1749,7 @@
       {
         "date": "2026-04-12",
         "revenue": 82.26,
-        "cost": 53.26,
+        "cost": 48.57,
         "fees": 10.46,
         "orders": 5,
         "units": 7,
@@ -1761,7 +1761,7 @@
       {
         "date": "2026-04-13",
         "revenue": 43.4,
-        "cost": 28.0,
+        "cost": 23.31,
         "fees": 5.02,
         "orders": 2,
         "units": 4,
@@ -2001,7 +2001,7 @@
       {
         "date": "2026-05-30",
         "revenue": 9.5,
-        "cost": 7.75,
+        "cost": 3.16,
         "fees": 1.8,
         "orders": 2,
         "units": 2,
@@ -2061,7 +2061,7 @@
       {
         "date": "2026-06-08",
         "revenue": 39.15,
-        "cost": 26.42,
+        "cost": 21.73,
         "fees": 5.07,
         "orders": 3,
         "units": 3,
@@ -2073,7 +2073,7 @@
       {
         "date": "2026-06-09",
         "revenue": 10.84,
-        "cost": 8.49,
+        "cost": 3.9,
         "fees": 1.93,
         "orders": 2,
         "units": 2,
@@ -2109,7 +2109,7 @@
       {
         "date": "2026-06-13",
         "revenue": 10.04,
-        "cost": 3.58,
+        "cost": 8.17,
         "fees": 1.85,
         "orders": 2,
         "units": 2,
@@ -2133,7 +2133,7 @@
       {
         "date": "2026-06-17",
         "revenue": 14.25,
-        "cost": 18.51,
+        "cost": 4.74,
         "fees": 2.25,
         "orders": 2,
         "units": 3,
@@ -2157,7 +2157,7 @@
       {
         "date": "2026-06-22",
         "revenue": 4.75,
-        "cost": 6.17,
+        "cost": 1.58,
         "fees": 0.9,
         "orders": 1,
         "units": 1,
@@ -2181,7 +2181,7 @@
       {
         "date": "2026-06-25",
         "revenue": 5.58,
-        "cost": 2.0,
+        "cost": 6.59,
         "fees": 0.98,
         "orders": 1,
         "units": 1,
@@ -2193,7 +2193,7 @@
       {
         "date": "2026-06-26",
         "revenue": 11.8,
-        "cost": 4.32,
+        "cost": 8.91,
         "fees": 1.77,
         "orders": 1,
         "units": 2,
@@ -2217,7 +2217,7 @@
       {
         "date": "2026-06-28",
         "revenue": 15.58,
-        "cost": 5.16,
+        "cost": 9.75,
         "fees": 2.83,
         "orders": 3,
         "units": 3,
@@ -2229,7 +2229,7 @@
       {
         "date": "2026-06-29",
         "revenue": 18.67,
-        "cost": 6.64,
+        "cost": 11.23,
         "fees": 3.12,
         "orders": 3,
         "units": 3,
@@ -2241,7 +2241,7 @@
       {
         "date": "2026-06-30",
         "revenue": 14.25,
-        "cost": 18.51,
+        "cost": 4.74,
         "fees": 1.8,
         "orders": 1,
         "units": 3,
@@ -2253,7 +2253,7 @@
       {
         "date": "2026-07-01",
         "revenue": 29.15,
-        "cost": 23.26,
+        "cost": 18.57,
         "fees": 3.22,
         "orders": 1,
         "units": 1,
@@ -2301,7 +2301,7 @@
       {
         "date": "2026-07-06",
         "revenue": 40.31,
-        "cost": 27.26,
+        "cost": 31.75,
         "fees": 4.73,
         "orders": 2,
         "units": 3,
@@ -2313,7 +2313,7 @@
       {
         "date": "2026-07-08",
         "revenue": 14.12,
-        "cost": 9.17,
+        "cost": 4.58,
         "fees": 2.69,
         "orders": 3,
         "units": 3,
@@ -2325,7 +2325,7 @@
       {
         "date": "2026-07-10",
         "revenue": 29.15,
-        "cost": 23.26,
+        "cost": 18.57,
         "fees": 3.22,
         "orders": 1,
         "units": 1,
@@ -2373,7 +2373,7 @@
       {
         "date": "2026-07-18",
         "revenue": 4.75,
-        "cost": 6.17,
+        "cost": 1.58,
         "fees": 0.9,
         "orders": 1,
         "units": 1,
@@ -2409,7 +2409,7 @@
       {
         "date": "2026-07-23",
         "revenue": 46.99,
-        "cost": 29.48,
+        "cost": 24.79,
         "fees": 6.26,
         "orders": 4,
         "units": 4,
@@ -2565,7 +2565,7 @@
       {
         "date": "2026-08-16",
         "revenue": 4.75,
-        "cost": 6.17,
+        "cost": 1.58,
         "fees": 0.9,
         "orders": 1,
         "units": 1,
@@ -2577,7 +2577,7 @@
       {
         "date": "2026-08-17",
         "revenue": 16.15,
-        "cost": 10.0,
+        "cost": 14.59,
         "fees": 2.88,
         "orders": 3,
         "units": 3,
@@ -2589,7 +2589,7 @@
       {
         "date": "2026-08-18",
         "revenue": 19.0,
-        "cost": 24.68,
+        "cost": 6.32,
         "fees": 2.25,
         "orders": 1,
         "units": 4,
@@ -2625,7 +2625,7 @@
       {
         "date": "2026-08-22",
         "revenue": 5.58,
-        "cost": 2.0,
+        "cost": 6.59,
         "fees": 0.98,
         "orders": 1,
         "units": 1,
@@ -2649,7 +2649,7 @@
       {
         "date": "2026-08-26",
         "revenue": 19.83,
-        "cost": 11.33,
+        "cost": 6.74,
         "fees": 3.23,
         "orders": 3,
         "units": 4,
@@ -2709,7 +2709,7 @@
       {
         "date": "2026-09-05",
         "revenue": 4.75,
-        "cost": 6.17,
+        "cost": 1.58,
         "fees": 0.9,
         "orders": 1,
         "units": 1,
@@ -2721,7 +2721,7 @@
       {
         "date": "2026-09-07",
         "revenue": 29.15,
-        "cost": 23.26,
+        "cost": 18.57,
         "fees": 3.22,
         "orders": 1,
         "units": 1,
@@ -2781,7 +2781,7 @@
       {
         "date": "2026-09-18",
         "revenue": 29.15,
-        "cost": 23.26,
+        "cost": 18.57,
         "fees": 3.22,
         "orders": 1,
         "units": 1,
@@ -2793,7 +2793,7 @@
       {
         "date": "2026-09-27",
         "revenue": 42.49,
-        "cost": 26.42,
+        "cost": 21.73,
         "fees": 5.14,
         "orders": 2,
         "units": 3,
@@ -2889,7 +2889,7 @@
       {
         "date": "2026-10-20",
         "revenue": 5.58,
-        "cost": 2.0,
+        "cost": 6.59,
         "fees": 0.98,
         "orders": 1,
         "units": 1,
@@ -2925,7 +2925,7 @@
       {
         "date": "2026-10-24",
         "revenue": 4.75,
-        "cost": 6.17,
+        "cost": 1.58,
         "fees": 0.9,
         "orders": 1,
         "units": 1,
@@ -2937,7 +2937,7 @@
       {
         "date": "2026-10-29",
         "revenue": 5.58,
-        "cost": 2.0,
+        "cost": 6.59,
         "fees": 0.98,
         "orders": 1,
         "units": 1,
@@ -2973,7 +2973,7 @@
       {
         "date": "2026-11-13",
         "revenue": 9.5,
-        "cost": 12.34,
+        "cost": 3.16,
         "fees": 1.8,
         "orders": 2,
         "units": 2,
@@ -3129,7 +3129,7 @@
       {
         "date": "2026-12-03",
         "revenue": 57.18,
-        "cost": 37.02,
+        "cost": 32.43,
         "fees": 6.78,
         "orders": 3,
         "units": 4,
@@ -3206,39 +3206,39 @@
         "orders": 3,
         "units": 11,
         "unmapped_units": 0,
-        "shipped": 1,
-        "paid": 2,
+        "shipped": 3,
+        "paid": 0,
         "unpaid": 0
       },
       {
         "date": "2026-12-10",
         "revenue": 54.38,
-        "cost": 45.58,
+        "cost": 36.3,
         "fees": 6.97,
         "orders": 4,
         "units": 4,
         "unmapped_units": 0,
-        "shipped": 0,
-        "paid": 4,
+        "shipped": 1,
+        "paid": 3,
         "unpaid": 0
       },
       {
         "date": "2026-12-11",
-        "revenue": 8.32,
-        "cost": 8.07,
-        "fees": 1.24,
-        "orders": 1,
-        "units": 1,
+        "revenue": 13.9,
+        "cost": 14.66,
+        "fees": 2.22,
+        "orders": 2,
+        "units": 2,
         "unmapped_units": 0,
         "shipped": 0,
-        "paid": 1,
+        "paid": 2,
         "unpaid": 0
       }
     ],
     "products": [
+      "Phish Donut Trout vinyl Stickers, Phish Concert Design, Vinyl Decal, Laptop Sticker, Water Bottle Decal, Music Festival",
       "Fridge Cig Coozie / Can Cooler",
       "Phish Donut Trout - Fish Embroidery Cap | Corduroy Dad Hat",
-      "Phish Donut Trout vinyl Stickers, Phish Concert Design, Vinyl Decal, Laptop Sticker, Water Bottle Decal, Music Festival",
       "Phish Fish Sun Hoodie | Phishing Hoodie | Fishman Donut | Phish Donut | Fishing Hoodie UPF  50+ Protection",
       "BMFS Train Graphic T-Shirt, Billy Strings Inspired Design, Unisex Tee, Casual Wear, Gift for Train Lovers, Everyday Comfort,",
       "Sunwashed Phish Fish embroidered Rope Cap | Golf Hat | Fish Lover&#39;s Hat | Fishing hat | Trout / Redfish Hat",
@@ -3827,9 +3827,9 @@
       ],
       [
         "2025-11-16",
-        2,
+        0,
         34.76,
-        18.42,
+        0.06,
         6
       ],
       [
@@ -3981,9 +3981,9 @@
       ],
       [
         "2025-12-05",
-        2,
+        0,
         4.75,
-        -2.07,
+        2.52,
         1
       ],
       [
@@ -4121,9 +4121,9 @@
       ],
       [
         "2025-12-15",
-        2,
+        0,
         4.75,
-        -2.07,
+        2.52,
         1
       ],
       [
@@ -4331,9 +4331,9 @@
       ],
       [
         "2026-01-19",
-        2,
+        0,
         5.58,
-        2.85,
+        -1.74,
         1
       ],
       [
@@ -4394,9 +4394,9 @@
       ],
       [
         "2026-02-05",
-        2,
+        0,
         4.75,
-        -2.07,
+        2.52,
         1
       ],
       [
@@ -4436,9 +4436,9 @@
       ],
       [
         "2026-02-23",
-        2,
+        0,
         4.75,
-        -2.07,
+        2.52,
         1
       ],
       [
@@ -4555,9 +4555,9 @@
       ],
       [
         "2026-03-12",
-        2,
+        0,
         9.5,
-        -3.94,
+        5.24,
         2
       ],
       [
@@ -4674,9 +4674,9 @@
       ],
       [
         "2026-04-12",
-        1,
+        2,
         29.15,
-        2.92,
+        7.61,
         1
       ],
       [
@@ -4716,9 +4716,9 @@
       ],
       [
         "2026-04-13",
-        1,
+        2,
         29.15,
-        2.92,
+        7.61,
         1
       ],
       [
@@ -4730,7 +4730,7 @@
       ],
       [
         "2026-04-15",
-        2,
+        0,
         6.22,
         3.11,
         1
@@ -4919,9 +4919,9 @@
       ],
       [
         "2026-05-30",
-        2,
+        0,
         4.75,
-        -2.07,
+        2.52,
         1
       ],
       [
@@ -4961,9 +4961,9 @@
       ],
       [
         "2026-06-08",
-        1,
+        2,
         29.15,
-        2.92,
+        7.61,
         1
       ],
       [
@@ -4982,9 +4982,9 @@
       ],
       [
         "2026-06-09",
-        2,
+        0,
         4.75,
-        -2.07,
+        2.52,
         1
       ],
       [
@@ -5017,9 +5017,9 @@
       ],
       [
         "2026-06-13",
-        2,
+        0,
         5.58,
-        2.85,
+        -1.74,
         1
       ],
       [
@@ -5038,9 +5038,9 @@
       ],
       [
         "2026-06-17",
-        2,
+        0,
         14.25,
-        -6.01,
+        7.76,
         3
       ],
       [
@@ -5059,9 +5059,9 @@
       ],
       [
         "2026-06-22",
-        2,
+        0,
         4.75,
-        -2.07,
+        2.52,
         1
       ],
       [
@@ -5073,16 +5073,16 @@
       ],
       [
         "2026-06-25",
-        2,
+        0,
         5.58,
-        2.85,
+        -1.74,
         1
       ],
       [
         "2026-06-26",
-        2,
+        0,
         11.8,
-        5.96,
+        1.37,
         2
       ],
       [
@@ -5101,9 +5101,9 @@
       ],
       [
         "2026-06-28",
-        2,
+        0,
         5.58,
-        2.85,
+        -1.74,
         1
       ],
       [
@@ -5122,9 +5122,9 @@
       ],
       [
         "2026-06-29",
-        2,
+        0,
         5.58,
-        2.85,
+        -1.74,
         1
       ],
       [
@@ -5143,16 +5143,16 @@
       ],
       [
         "2026-06-30",
-        2,
+        0,
         14.25,
-        -5.81,
+        7.96,
         3
       ],
       [
         "2026-07-01",
-        1,
+        2,
         29.15,
-        2.92,
+        7.61,
         1
       ],
       [
@@ -5185,23 +5185,23 @@
       ],
       [
         "2026-07-06",
-        1,
-        29.15,
-        2.92,
-        1
+        0,
+        11.16,
+        -3.28,
+        2
       ],
       [
         "2026-07-06",
         2,
-        11.16,
-        5.9,
-        2
+        29.15,
+        7.61,
+        1
       ],
       [
         "2026-07-08",
-        2,
+        0,
         4.75,
-        -2.07,
+        2.52,
         1
       ],
       [
@@ -5220,9 +5220,9 @@
       ],
       [
         "2026-07-10",
-        1,
+        2,
         29.15,
-        2.92,
+        7.61,
         1
       ],
       [
@@ -5248,9 +5248,9 @@
       ],
       [
         "2026-07-18",
-        2,
+        0,
         4.75,
-        -2.07,
+        2.52,
         1
       ],
       [
@@ -5276,9 +5276,9 @@
       ],
       [
         "2026-07-23",
-        1,
+        2,
         29.15,
-        2.92,
+        7.61,
         1
       ],
       [
@@ -5367,7 +5367,7 @@
       ],
       [
         "2026-08-05",
-        2,
+        0,
         20.66,
         1.96,
         4
@@ -5430,16 +5430,16 @@
       ],
       [
         "2026-08-16",
-        2,
+        0,
         4.75,
-        -2.07,
+        2.52,
         1
       ],
       [
         "2026-08-17",
-        2,
+        0,
         5.58,
-        2.85,
+        -1.74,
         1
       ],
       [
@@ -5458,9 +5458,9 @@
       ],
       [
         "2026-08-18",
-        2,
+        0,
         19.0,
-        -7.68,
+        10.68,
         4
       ],
       [
@@ -5479,9 +5479,9 @@
       ],
       [
         "2026-08-22",
-        2,
+        0,
         5.58,
-        2.85,
+        -1.74,
         1
       ],
       [
@@ -5493,9 +5493,9 @@
       ],
       [
         "2026-08-26",
-        2,
+        0,
         4.75,
-        -2.07,
+        2.52,
         1
       ],
       [
@@ -5556,16 +5556,16 @@
       ],
       [
         "2026-09-05",
-        2,
+        0,
         4.75,
-        -2.07,
+        2.52,
         1
       ],
       [
         "2026-09-07",
-        1,
+        2,
         29.15,
-        2.92,
+        7.61,
         1
       ],
       [
@@ -5598,16 +5598,16 @@
       ],
       [
         "2026-09-18",
-        1,
+        2,
         29.15,
-        2.92,
+        7.61,
         1
       ],
       [
         "2026-09-27",
-        1,
+        2,
         32.99,
-        6.4,
+        11.09,
         1
       ],
       [
@@ -5640,7 +5640,7 @@
       ],
       [
         "2026-10-08",
-        2,
+        0,
         6.22,
         3.11,
         1
@@ -5696,9 +5696,9 @@
       ],
       [
         "2026-10-20",
-        2,
+        0,
         5.58,
-        2.85,
+        -1.74,
         1
       ],
       [
@@ -5717,16 +5717,16 @@
       ],
       [
         "2026-10-24",
-        2,
+        0,
         4.75,
-        -2.07,
+        2.52,
         1
       ],
       [
         "2026-10-29",
-        2,
+        0,
         5.58,
-        2.85,
+        -1.74,
         1
       ],
       [
@@ -5759,9 +5759,9 @@
       ],
       [
         "2026-11-13",
-        2,
+        0,
         9.5,
-        -4.14,
+        5.04,
         2
       ],
       [
@@ -5871,9 +5871,9 @@
       ],
       [
         "2026-12-03",
-        2,
+        0,
         17.19,
-        4.35,
+        8.94,
         3
       ],
       [
@@ -5941,7 +5941,7 @@
       ],
       [
         "2026-12-07",
-        0,
+        1,
         8.32,
         -0.74,
         1
@@ -5962,7 +5962,7 @@
       ],
       [
         "2026-12-09",
-        0,
+        1,
         91.52,
         -6.58,
         11
@@ -5970,27 +5970,34 @@
       [
         "2026-12-10",
         0,
+        4.75,
+        2.52,
+        1
+      ],
+      [
+        "2026-12-10",
+        1,
         16.64,
         -1.49,
         2
       ],
       [
         "2026-12-10",
-        1,
-        32.99,
-        6.4,
-        1
-      ],
-      [
-        "2026-12-10",
         2,
-        4.75,
-        -2.07,
+        32.99,
+        11.09,
         1
       ],
       [
         "2026-12-11",
         0,
+        5.58,
+        -1.74,
+        1
+      ],
+      [
+        "2026-12-11",
+        1,
         8.32,
         -0.74,
         1
@@ -6005,6 +6012,13 @@
         "amount": 14.43
       },
       {
+        "date": "2026-12-11",
+        "products": "Phish Donut Trout vinyl Stickers, Phish Concert Design, Vinyl Decal, Laptop Sticker, Water Bottle Decal, Music Festival",
+        "units": 1,
+        "status": "paid",
+        "amount": 10.96
+      },
+      {
         "date": "2026-12-10",
         "products": "Phish Donut Trout vinyl Stickers, Phish Concert Design, Vinyl Decal, Laptop Sticker, Water Bottle Decal, Music Festival",
         "units": 1,
@@ -6015,7 +6029,7 @@
         "date": "2026-12-10",
         "products": "Fridge Cig Coozie / Can Cooler",
         "units": 1,
-        "status": "paid",
+        "status": "shipped",
         "amount": 15.14
       },
       {
@@ -6036,14 +6050,14 @@
         "date": "2026-12-09",
         "products": "Fridge Cig Coozie / Can Cooler",
         "units": 2,
-        "status": "paid",
+        "status": "shipped",
         "amount": 24.12
       },
       {
         "date": "2026-12-09",
         "products": "Fridge Cig Coozie / Can Cooler",
         "units": 1,
-        "status": "paid",
+        "status": "shipped",
         "amount": 15.53
       },
       {
@@ -8530,6 +8544,17 @@
         "shipping": 5.59,
         "tax": 0.52,
         "total": 14.43,
+        "refunds": 0
+      },
+      {
+        "date": "2026-12-11",
+        "state": "TX",
+        "country": "US",
+        "items": 5.58,
+        "discount": 0,
+        "shipping": 4.59,
+        "tax": 0.79,
+        "total": 10.96,
         "refunds": 0
       },
       {
