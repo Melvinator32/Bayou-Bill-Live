@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:36:14",
+  "generated_at": "2026-12-16T21:05:45",
   "currency": "USD",
   "window": {
     "start": "2026-11-19",
@@ -251,8 +251,8 @@
     }
   ],
   "fulfillment": {
-    "shipped": 30,
-    "paid": 13,
+    "shipped": 33,
+    "paid": 10,
     "unpaid": 0
   },
   "recent_orders": [
@@ -274,7 +274,7 @@
       "date": "2026-12-15",
       "products": "Fridge Cig Coozie / Can Cooler",
       "units": 1,
-      "status": "paid",
+      "status": "shipped",
       "amount": 13.34
     },
     {
@@ -288,7 +288,7 @@
       "date": "2026-12-14",
       "products": "Fridge Cig Coozie / Can Cooler",
       "units": 1,
-      "status": "paid",
+      "status": "shipped",
       "amount": 14.67
     },
     {
@@ -323,7 +323,7 @@
       "date": "2026-12-11",
       "products": "Phish Donut Trout vinyl Stickers, Phish Concert Design, Vinyl Decal, Laptop Sticker, Water Bottle Decal, Music Festival",
       "units": 1,
-      "status": "paid",
+      "status": "shipped",
       "amount": 10.96
     }
   ],
@@ -3230,8 +3230,8 @@
         "orders": 2,
         "units": 2,
         "unmapped_units": 0,
-        "shipped": 1,
-        "paid": 1,
+        "shipped": 2,
+        "paid": 0,
         "unpaid": 0
       },
       {
@@ -3254,8 +3254,8 @@
         "orders": 1,
         "units": 1,
         "unmapped_units": 0,
-        "shipped": 0,
-        "paid": 1,
+        "shipped": 1,
+        "paid": 0,
         "unpaid": 0
       },
       {
@@ -3266,8 +3266,8 @@
         "orders": 4,
         "units": 4,
         "unmapped_units": 0,
-        "shipped": 0,
-        "paid": 4,
+        "shipped": 1,
+        "paid": 3,
         "unpaid": 0
       }
     ],
@@ -6114,7 +6114,7 @@
         "date": "2026-12-15",
         "products": "Fridge Cig Coozie / Can Cooler",
         "units": 1,
-        "status": "paid",
+        "status": "shipped",
         "amount": 13.34
       },
       {
@@ -6128,7 +6128,7 @@
         "date": "2026-12-14",
         "products": "Fridge Cig Coozie / Can Cooler",
         "units": 1,
-        "status": "paid",
+        "status": "shipped",
         "amount": 14.67
       },
       {
@@ -6163,7 +6163,7 @@
         "date": "2026-12-11",
         "products": "Phish Donut Trout vinyl Stickers, Phish Concert Design, Vinyl Decal, Laptop Sticker, Water Bottle Decal, Music Festival",
         "units": 1,
-        "status": "paid",
+        "status": "shipped",
         "amount": 10.96
       },
       {
