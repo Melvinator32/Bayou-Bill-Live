@@ -2,8 +2,10 @@
 // Minimal Cloudflare D1 helper for CI, using the D1 REST API (no account ids in the repo).
 //   node d1.mjs ensure <database-name>        -> prints the database id, creating the database if missing
 //   node d1.mjs execute <database-name> <file> -> runs a SQL file, one statement per request batch
+//   node d1.mjs secret-get <database-name> <key> <out-file> -> writes a saved sync secret to a file (nothing if none)
+//   node d1.mjs secret-put <database-name> <key> <in-file>  -> saves a sync secret read from a file
 // Needs CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID in the environment. Never prints secrets.
-import { readFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 
 const token = process.env.CLOUDFLARE_API_TOKEN;
 const account = process.env.CLOUDFLARE_ACCOUNT_ID;
@@ -50,7 +52,24 @@ if (cmd === 'ensure') {
     await cf(`/${id}/query`, { method: 'POST', body: JSON.stringify({ sql: stmts[i] }) });
   }
   console.error(`Ran ${stmts.length} statement(s) on ${name}`);
+} else if (cmd === 'secret-get' || cmd === 'secret-put') {
+  // Values travel only through files, never argv or stdout, so they cannot leak into logs.
+  const [, , key, path] = process.argv.slice(2);
+  if (!key || !path) { console.error(`usage: d1.mjs ${cmd} <name> <key> <file>`); process.exit(2); }
+  const id = await findId(name);
+  if (!id) { console.error(`D1 database ${name} not found`); process.exit(3); }
+  if (cmd === 'secret-get') {
+    const res = await cf(`/${id}/query`, { method: 'POST', body: JSON.stringify({ sql: 'SELECT value, updated_at FROM sync_secrets WHERE name = ?', params: [key] }) });
+    const row = res?.[0]?.results?.[0];
+    if (row?.value) { writeFileSync(path, row.value); console.error(`Loaded ${key} (saved ${row.updated_at})`); }
+    else console.error(`No saved ${key}`);
+  } else {
+    const value = readFileSync(path, 'utf8').trim();
+    if (!value) { console.error('Nothing to save'); process.exit(4); }
+    await cf(`/${id}/query`, { method: 'POST', body: JSON.stringify({ sql: "INSERT INTO sync_secrets (name, value, updated_at) VALUES (?, ?, strftime('%Y-%m-%dT%H:%M:%fZ','now')) ON CONFLICT(name) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at", params: [key, value] }) });
+    console.error(`Saved ${key}`);
+  }
 } else {
-  console.error('usage: d1.mjs ensure <name> | execute <name> <file>');
+  console.error('usage: d1.mjs ensure <name> | execute <name> <file> | secret-get|secret-put <name> <key> <file>');
   process.exit(2);
 }

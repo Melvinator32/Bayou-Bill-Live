@@ -38,6 +38,21 @@ jobs:
       - name: Run sales tax worksheet tests
         run: node --test tests/tax.test.cjs
 
+      # Etsy refresh tokens last 90 days, and Etsy hands back a fresh one on every use.
+      # The sync saves each fresh token in the finance database and starts from the
+      # latest one, so the 90 days never run out while the sync keeps running.
+      # Falls back to the ETSY_REFRESH_TOKEN secret if nothing is saved yet.
+      - name: Load the latest Etsy refresh token
+        continue-on-error: true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID || '8a4a75ee070deb49594b7550c4603701' }}
+          TOKEN_STORE: ${{ vars.ETSY_TOKEN_STORE || 'mcknight-finance' }}
+        run: |
+          [ -n "$CLOUDFLARE_API_TOKEN" ] || exit 0
+          node finance/scripts/d1.mjs secret-get "$TOKEN_STORE" etsy_refresh_token "$RUNNER_TEMP/etsy_saved_token"
+          [ -s "$RUNNER_TEMP/etsy_saved_token" ] && echo "::add-mask::$(cat "$RUNNER_TEMP/etsy_saved_token")" || true
+
       - name: Sync Etsy + Printify and build data.json
         working-directory: etsy-printify-tracker
         env:
@@ -49,7 +64,14 @@ jobs:
           PRINTIFY_SHOP_ID: ${{ secrets.PRINTIFY_SHOP_ID }}
           NEW_REFRESH_TOKEN_FILE: ${{ runner.temp }}/etsy_refresh_token
           TRACKER_DB_KEEP: ${{ runner.temp }}/tracker.db
-        run: python cloud_publish.py
+        run: |
+          SAVED="$RUNNER_TEMP/etsy_saved_token"
+          if [ -s "$SAVED" ]; then
+            # Try the saved token first; if Etsy rejects it, retry with the secret.
+            ETSY_REFRESH_TOKEN="$(cat "$SAVED")" python cloud_publish.py && exit 0
+            echo "::warning::The saved Etsy token was rejected; retrying with the ETSY_REFRESH_TOKEN secret."
+          fi
+          python cloud_publish.py
 
       # Optional: push Bayou Bill revenue, fees and Printify costs into the finance platform.
       # Skips quietly until CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID are set, and never
@@ -75,19 +97,22 @@ jobs:
         if: always()
         run: rm -f "$RUNNER_TEMP/tracker.db" "$RUNNER_TEMP/tracker.db-wal" "$RUNNER_TEMP/tracker.db-shm" "$RUNNER_TEMP/bayou_bill.sql"
 
-      - name: Save rotated Etsy refresh token
+      - name: Save the new Etsy refresh token
+        if: always()
         env:
-          GH_TOKEN: ${{ secrets.SECRETS_PAT }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID || '8a4a75ee070deb49594b7550c4603701' }}
+          TOKEN_STORE: ${{ vars.ETSY_TOKEN_STORE || 'mcknight-finance' }}
           TOKEN_FILE: ${{ runner.temp }}/etsy_refresh_token
         run: |
+          trap 'rm -f "$TOKEN_FILE" "$RUNNER_TEMP/etsy_saved_token"' EXIT
           [ -s "$TOKEN_FILE" ] || exit 0
-          if [ -n "$GH_TOKEN" ]; then
-            gh secret set ETSY_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$TOKEN_FILE"
-            echo "Updated the ETSY_REFRESH_TOKEN secret."
-          else
-            echo "::warning::Etsy issued a new refresh token but SECRETS_PAT is not set, so the ETSY_REFRESH_TOKEN secret will expire 90 days after it was created."
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::warning::Etsy issued a new refresh token but CLOUDFLARE_API_TOKEN is not set, so it could not be saved."
+            exit 0
           fi
-          rm -f "$TOKEN_FILE"
+          node finance/scripts/d1.mjs secret-put "$TOKEN_STORE" etsy_refresh_token "$TOKEN_FILE" \
+            || echo "::error::Could not save the new Etsy refresh token. Re-run this workflow; the previous token still works until its 90 days run out."
 
       - name: Commit data.json
         run: |
