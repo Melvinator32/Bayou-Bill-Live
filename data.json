@@ -1,46 +1,42 @@
 {
-  "generated_at": "2026-12-18T22:00:43",
+  "generated_at": "2026-12-19T05:15:48",
   "currency": "USD",
   "window": {
-    "start": "2026-11-21",
-    "end": "2026-12-18",
+    "start": "2026-11-22",
+    "end": "2026-12-19",
     "days": 28
   },
   "kpis": {
     "revenue": {
       "value": 1050.92,
-      "prior": 379.39
+      "prior": 374.64
     },
     "orders": {
       "value": 43,
-      "prior": 13
+      "prior": 12
     },
     "avg_order_value": {
       "value": 24.44,
-      "prior": 29.18
+      "prior": 31.22
     },
     "product_cost": {
-      "value": 660.02,
-      "prior": 251.65
+      "value": 655.25,
+      "prior": 250.07
     },
     "fees": {
       "value": 119.19,
-      "prior": 41.89
+      "prior": 40.99
     },
     "profit": {
-      "value": 271.71,
-      "prior": 85.85
+      "value": 276.48,
+      "prior": 83.58
     },
     "margin": {
-      "value": 25.9,
-      "prior": 22.6
+      "value": 26.3,
+      "prior": 22.3
     }
   },
   "daily_revenue": [
-    {
-      "date": "2026-11-21",
-      "revenue": 0
-    },
     {
       "date": "2026-11-22",
       "revenue": 5.58
@@ -148,6 +144,10 @@
     {
       "date": "2026-12-18",
       "revenue": 14.25
+    },
+    {
+      "date": "2026-12-19",
+      "revenue": 0
     }
   ],
   "monthly": [
@@ -209,7 +209,7 @@
     {
       "month": "2026-12",
       "revenue": 860.75,
-      "profit": 216.83
+      "profit": 221.6
     }
   ],
   "top_products": [
@@ -3285,7 +3285,7 @@
       {
         "date": "2026-12-18",
         "revenue": 14.25,
-        "cost": 9.51,
+        "cost": 4.74,
         "fees": 1.8,
         "orders": 1,
         "units": 3,
@@ -6130,7 +6130,7 @@
         "2026-12-18",
         0,
         14.25,
-        3.19,
+        7.96,
         3
       ]
     ],
